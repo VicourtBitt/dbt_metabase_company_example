@@ -1,0 +1,10 @@
+product_id,product_name,category,base_price
+1bd21a0f,Call Option - VALE3,Derivatives,5.5
+1502c68f,Put Option - PETR4,Derivatives,3.2
+2f4a5f73,Corporate Wealth Management,Services,5000.0
+3ea5e0b1,Agro Credit Line Fee,Credit,1500.0
+6f121d9a,Personal Loan Origination,Credit,250.0
+858138ac,Forex Hedging Contract,Derivatives,1200.0
+d536a42c,Audit & Tax Advisory,Services,8500.0
+c56b9287,Cryptocurrency Management Fee,Investments,85.0
+be674ad5,Treasury Direct Custody,Investments,15.0

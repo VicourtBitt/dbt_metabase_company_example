@@ -1,0 +1,801 @@
+lead_id,full_name,company_name,email,phone,lead_source,attributed_ad_id,created_at
+LD-B68B7641,Thales Vieira,,ppastor@hotmail.com,61 9157-4136,Cold Call,,2024-03-26T05:23:34.906430
+LD-BE486BCC,Felipe Silveira,,lsousa@hotmail.com,+55 22 4244-4456,Referral,,2024-07-14T22:47:03.039151
+LD-B37C641E,Sr. Samuel Porto,Pacheco Borges S.A.,vieiraliam@yahoo.com.br,65 8309-5190,Paid Search,AD-A5E06065,2026-06-26T23:32:02.976852
+LD-178BF3CA,Kaique Pereira,Borges - EI,alexandre49@yahoo.com.br,+55 73 1121-0130,Organic Search,,2026-09-18T18:57:20.037898
+LD-7926E224,Camila Borges,,ana-liz06@gmail.com,74 5863-8693,Organic Search,,2024-03-12T21:45:07.762374
+LD-FEF6AF21,Enrico Andrade,Jesus - EI,santosdiogo@gmail.com,+55 33 5459-7134,Cold Call,,2024-01-26T20:19:56.954950
+LD-3481DD3A,Evelyn Fonseca,,dteixeira@outlook.com.br,51 8140-9069,Webinar,,2024-09-02T00:47:17.242079
+LD-2FB2F1AC,Ana Beatriz Alves,da Costa,ysousa@outlook.com.br,69 0671-1430,Cold Call,,2025-03-05T20:59:19.332253
+LD-B0D65986,Zoe Almeida,Moreira,olima@icloud.com,92 0541-5635,Webinar,,2025-06-17T13:32:51.814653
+LD-2B600DCA,Aurora Alves,,stella50@outlook.com.br,54 2499-0044,Referral,,2026-01-18T13:39:50.800069
+LD-F2D6B9CD,Davi Luiz Silveira,,souzanicolas@yahoo.com.br,+55 44 5546-5900,Webinar,,2025-07-28T23:03:13.972711
+LD-000B8669,Maitê Nascimento,,jose-pedroazevedo@yahoo.com.br,0300 634 3810,Referral,,2024-04-06T10:10:30.814423
+LD-06370018,Sr. Luiz Fernando Marques,,vinicius35@uol.com.br,65 1938-2485,Cold Call,,2025-06-27T06:41:05.790107
+LD-65DAF7FC,Anthony Gabriel Garcia,Oliveira Cavalcante S/A,ocunha@terra.com.br,51 9554-4126,Organic Search,,2026-01-03T12:13:51.873406
+LD-3C9FB03B,Maria Alice Macedo,,rfreitas@outlook.com.br,+55 92 9776-1182,Referral,,2025-02-24T21:01:24.344370
+LD-D62E38BC,Maria Clara Sá,,aparecidaluiz-felipe@uol.com.br,35 6754-2213,Paid Search,AD-EDA253DA,2024-08-23T08:52:34.614811
+LD-342E2454,Augusto Souza,,joaquim33@bol.com.br,49 5443-3570,Referral,,2025-05-21T22:29:21.394252
+LD-8BC9F54D,João Gabriel Siqueira,Moraes,gomesmaysa@uol.com.br,65 0836-4516,Cold Call,,2024-12-11T20:17:38.384401
+LD-C34E4E71,Kevin Moraes,Camargo,camposmilena@gmail.com,91 3037-6413,Cold Call,,2024-01-13T09:24:00.769071
+LD-0791E20E,Davi Luiz Correia,,falves@outlook.com.br,+55 11 5717-2961,Organic Search,,2024-03-19T15:05:17.400540
+LD-D2B935AB,Aylla Nogueira,,pvieira@yahoo.com.br,+55 99 8420-0159,Organic Search,,2024-10-17T22:55:21.165811
+LD-34F2EB0C,Joaquim da Cruz,Borges,balmeida@bol.com.br,+55 69 5218-3034,Paid Social,AD-995B2FE4,2025-03-06T06:44:05.515574
+LD-65BD181A,Valentina Moura,Pires,zcosta@yahoo.com.br,35 9840-3126,Paid Search,AD-984E108C,2025-01-07T20:09:06.780405
+LD-3C9E21BE,Antony Silva,,da-costamaria-clara@live.com,44 6137-8683,Referral,,2026-07-16T17:01:15.643402
+LD-9355BFD7,Luigi Marques,Melo e Filhos,silveiraluiz-fernando@gmail.com,+55 43 1901-1207,Paid Social,AD-E3DDCCDB,2025-04-01T03:07:02.001245
+LD-71B562F7,Luiz Gustavo Novais,Dias,castrovinicius@outlook.com.br,21 1333-6468,Referral,,2024-11-13T03:46:48.921410
+LD-49A99222,Sr. Otávio da Rocha,Fogaça,ravy17@gmail.com,97 2040-9413,Webinar,,2025-03-04T15:38:05.732868
+LD-16605953,Diego Vasconcelos,Almeida,luan54@hotmail.com,+55 31 9753-3114,Webinar,,2025-11-04T07:26:40.444096
+LD-584C9097,Stephany Fonseca,Pereira Abreu e Filhos,esiqueira@live.com,44 1034-2123,Referral,,2024-10-21T02:58:33.164342
+LD-4ED33255,Henry Gabriel Nogueira,Azevedo,juan42@outlook.com.br,+55 43 2059-5929,Cold Call,,2025-07-01T15:41:11.023710
+LD-6EEEDBC7,Esther Souza,Aragão S/A,glima@uol.com.br,48 7243-7135,Paid Social,AD-55C21A10,2024-01-29T02:44:57.613691
+LD-7C0610B5,Raul Almeida,Andrade,kalves@icloud.com,+55 65 6776-5274,Organic Search,,2024-12-21T08:03:42.300178
+LD-7A238F17,Theo da Cunha,,bvieira@bol.com.br,+55 28 7674-1730,Paid Social,AD-68A4B358,2025-06-18T13:17:46.725947
+LD-441D8066,Lavínia Peixoto,da Luz,marqueseduarda@yahoo.com.br,+55 37 3329-6317,Paid Search,AD-20755B83,2025-01-31T22:13:20.633672
+LD-901FBA4F,Pedro Lucas Dias,Rocha Ramos S.A.,nunesclarice@bol.com.br,82 2662-7093,Organic Search,,2025-04-08T19:19:05.468198
+LD-95EDE64E,Breno Gonçalves,,moraesmaria-flor@gmail.com,+55 68 0967-6651,Cold Call,,2025-05-22T11:39:07.704989
+LD-31011BE8,Allana Alves,Casa Grande S.A.,anthony25@yahoo.com.br,+55 33 1780-7625,Cold Call,,2026-10-16T15:47:06.086045
+LD-8DC69CF9,Erick Barbosa,Monteiro S.A.,alanabarros@hotmail.com,+55 66 5543-4542,Organic Search,,2025-02-06T07:54:53.203785
+LD-6738E636,Gustavo Campos,Campos,diasvitor@icloud.com,+55 48 3299-1741,Paid Search,AD-5AA666C7,2026-02-15T13:15:17.651969
+LD-5D3F5393,Dr. Noah Mendonça,,juliasiqueira@outlook.com.br,48 2466-5118,Paid Search,AD-76E1E09C,2026-01-05T22:17:51.107217
+LD-86483995,Cauê Aragão,,da-cunhamariana@hotmail.com,+55 98 4820-4026,Paid Social,AD-E881F4F9,2025-06-02T11:48:21.690261
+LD-3F16E8A8,José Pedro Azevedo,Pastor Azevedo S.A.,lucas-gabrielmartins@terra.com.br,+55 48 6374-7263,Organic Search,,2026-03-13T02:44:49.603683
+LD-4C198ECD,Hellena Silva,Cirino S/A,amanda40@bol.com.br,+55 77 8272-2761,Webinar,,2026-04-20T19:38:37.243108
+LD-4AF1B85F,Ana Cecília Cunha,Mendonça,fernando59@uol.com.br,+55 71 2445-5149,Referral,,2024-03-08T00:18:26.816288
+LD-442F7EA6,Davi Luiz Porto,,paragao@yahoo.com.br,+55 34 6869-8824,Cold Call,,2026-01-31T17:56:39.030190
+LD-139A1507,Dra. Ágatha Jesus,Azevedo Garcia S/A,vbarbosa@live.com,+55 62 9133-6227,Paid Search,AD-76E1E09C,2026-02-04T03:54:17.659179
+LD-C464A09F,Maysa Monteiro,da Rocha Ltda.,jade64@outlook.com.br,+55 96 7564-8121,Referral,,2024-06-01T15:03:37.344760
+LD-A34A1A2B,Sr. Isaac Pastor,,caleb34@terra.com.br,+55 38 8466-6319,Paid Social,AD-5FAB57F9,2026-05-21T23:01:51.840372
+LD-6F0CAE7D,Srta. Cecília Pires,,ucassiano@gmail.com,55 7023-4161,Paid Social,AD-13735D4B,2024-01-28T04:12:43.568639
+LD-3AC2048A,Ana Vitória Jesus,,knascimento@yahoo.com.br,19 1740-9711,Cold Call,,2024-11-21T15:56:51.487437
+LD-B0D7BC6A,Carolina Martins,,maria-lizcamara@yahoo.com.br,+55 41 5141-3636,Paid Search,AD-8AF54923,2024-07-18T07:27:57.399624
+LD-A560803F,Ana Júlia Barros,Lopes Pastor S/A,raquel93@uol.com.br,17 1761-9523,Referral,,2024-06-27T16:01:48.358465
+LD-A524575B,Maria Flor Vasconcelos,,ynascimento@icloud.com,44 7817-8233,Paid Search,AD-A37482A2,2023-12-03T06:10:35.885041
+LD-59E8F715,Sr. Bryan Novais,,monteiroisabela@hotmail.com,44 6767-2908,Paid Social,AD-08B5CEAD,2024-09-09T20:55:15.301031
+LD-3B89EC45,Alícia Brito,,clarice55@hotmail.com,+55 98 4957-1462,Webinar,,2026-06-27T18:20:46.574945
+LD-18A4EC4B,Srta. Maria Isis Alves,,oliver42@gmail.com,48 3907-9524,Cold Call,,2025-08-15T09:45:00.453751
+LD-BE849AF8,Antony Novaes,,mariah31@live.com,27 7654-5938,Referral,,2024-10-31T20:14:18.158608
+LD-8069B971,Srta. Camila Macedo,Costa S/A,marcelo73@gmail.com,17 5152-6167,Cold Call,,2024-01-06T02:10:26.222300
+LD-F84EB8D6,Theodoro Machado,da Mata Sampaio - EI,talmeida@gmail.com,82 6301-7960,Cold Call,,2024-08-09T12:54:28.556320
+LD-0FF2A4F2,Francisco Almeida,Moraes,vicente95@uol.com.br,+55 15 1891-1814,Organic Search,,2024-09-19T05:35:35.236018
+LD-8F0706D6,Stella Monteiro,,souzajuliana@hotmail.com,+55 86 9229-9421,Organic Search,,2024-06-18T11:46:09.713189
+LD-4A4735A5,Alexandre da Cunha,Pereira,vrodrigues@gmail.com,+55 53 6298-7619,Paid Social,AD-E12D7187,2024-04-10T11:54:08.810860
+LD-868DB6A0,Vitor Gabriel Martins,,andradenoah@live.com,27 1922-9386,Organic Search,,2025-06-02T09:29:34.764914
+LD-0A51D324,Daniela Gomes,,ana-beatrizaraujo@bol.com.br,+55 18 8252-7263,Referral,,2026-07-19T23:47:53.519653
+LD-9FEEA74F,Leandro Fernandes,Pereira da Mota - ME,qlopes@hotmail.com,+55 21 2607-7569,Organic Search,,2024-05-27T08:18:25.961256
+LD-7EC2A28F,Maria Isis Cassiano,Guerra,eloanovais@gmail.com,+55 65 2550-0889,Organic Search,,2024-12-10T00:06:01.598271
+LD-523F7B91,Hellena Lima,Nunes,ppacheco@terra.com.br,86 5082-3849,Paid Social,AD-5FAB57F9,2026-06-05T19:59:27.687788
+LD-367BB609,Antony Novaes,,da-rosabruna@uol.com.br,+55 24 0029-9970,Paid Search,AD-92D27CAE,2023-12-28T21:37:13.774817
+LD-BCEB259D,Aylla Farias,,maria-isis28@gmail.com,94 9938-8558,Paid Social,AD-EFAF5B39,2025-04-15T10:30:14.991409
+LD-F8D75CDE,Eduarda Fogaça,,ncavalcanti@bol.com.br,74 9200-8093,Webinar,,2024-06-21T09:04:44.983572
+LD-9B9DCB83,João Guilherme da Conceição,Rodrigues Marques e Filhos,hnovaes@live.com,+55 83 5458-3352,Referral,,2024-12-11T00:21:15.954111
+LD-734F8D10,Sr. Pietro Oliveira,,novaeseloa@yahoo.com.br,68 4907-6721,Referral,,2025-11-21T11:45:24.092766
+LD-E6E45D96,Nicolas Macedo,,omelo@terra.com.br,+55 11 9985-4870,Webinar,,2024-11-25T06:17:32.402817
+LD-CEE8466F,Anna Liz Duarte,da Rosa,mariah49@outlook.com.br,93 1790-5278,Referral,,2026-07-26T22:15:52.628527
+LD-6055C8D2,Luiza Siqueira,das Neves,goncalvesjade@gmail.com,54 9118-9685,Cold Call,,2026-03-20T10:49:47.053158
+LD-50AF4B24,Rafaela Mendes,,svieira@gmail.com,53 7550-7867,Referral,,2024-12-11T21:05:01.919829
+LD-7BE7C2AE,Josué Machado,Abreu Farias Ltda.,gael-henrique05@icloud.com,92 6821-8422,Webinar,,2025-02-03T08:00:53.972794
+LD-32B6915A,Levi Gomes,,costelakamilly@outlook.com.br,75 7479-4350,Paid Search,AD-893342EA,2025-09-04T20:07:53.221144
+LD-39800926,Sra. Isadora Duarte,,xviana@bol.com.br,84 8082-0660,Paid Search,AD-92D27CAE,2025-04-24T15:51:48.316097
+LD-9DCA7E7D,Liam Teixeira,Vargas da Cruz S.A.,fpinto@yahoo.com.br,22 3070-0318,Paid Social,AD-B4337A63,2026-09-07T01:09:37.936285
+LD-FF9B63A3,Clara Silva,Lima S/A,olivialopes@live.com,54 1060-2511,Webinar,,2024-08-02T03:48:46.881487
+LD-26372212,Guilherme Souza,,soliveira@hotmail.com,84 3285-2860,Referral,,2024-09-07T16:52:34.158761
+LD-906E9A15,Rafaela Silveira,,qcunha@gmail.com,12 7410-0647,Paid Search,AD-5AA666C7,2026-08-08T22:15:12.741980
+LD-FE2ABAC6,Maria Fernanda da Paz,Cassiano S/A,valentinavasconcelos@icloud.com,+55 54 6554-9756,Organic Search,,2024-07-23T09:04:25.166477
+LD-19B58EDA,Yuri Porto,Brito,rdas-neves@hotmail.com,+55 48 1493-2116,Paid Search,AD-558F8A71,2025-04-15T16:37:27.061584
+LD-7822E96B,Sr. Thomas Fonseca,Rodrigues,isaac87@bol.com.br,+55 69 2882-0053,Cold Call,,2026-01-09T04:03:56.953188
+LD-2CE0293B,Sr. Ravi Pires,,salesanna-liz@yahoo.com.br,63 1461-2400,Cold Call,,2024-08-15T19:33:20.448145
+LD-32B6DD9C,Maria Cecília da Conceição,,novaisluiz-otavio@terra.com.br,48 8769-0734,Cold Call,,2025-03-05T07:18:06.314811
+LD-B59509F6,Maria Vitória Lopes,Freitas Montenegro S/A,ribeirojoao-felipe@yahoo.com.br,+55 16 8996-2319,Organic Search,,2024-06-25T20:24:21.039444
+LD-CBE5985B,Sr. Miguel Lima,Pinto Almeida - EI,biancavargas@live.com,38 5714-0929,Paid Search,AD-C9BE5B21,2025-04-05T01:53:16.665334
+LD-00B169F1,Zoe Moreira,Aparecida - EI,uferreira@terra.com.br,+55 18 6783-8771,Organic Search,,2025-05-09T09:58:55.953007
+LD-19A8BF40,Dr. Cauê da Conceição,,luiz-otaviopinto@terra.com.br,53 3946-0880,Webinar,,2025-12-11T22:57:10.182437
+LD-7A1512D3,Srta. Lunna Rezende,,camargoclara@gmail.com,+55 41 5608-9080,Cold Call,,2024-12-04T18:59:28.998595
+LD-00A94830,Ravy Caldeira,Moura Ltda.,ana-clara98@yahoo.com.br,+55 37 8990-0871,Webinar,,2024-03-19T08:46:14.145800
+LD-F17F8D84,Isabela Borges,Souza S.A.,ana-beatriz99@yahoo.com.br,+55 62 9871-2208,Webinar,,2025-05-01T12:59:15.730322
+LD-446B268F,Sra. Fernanda Pinto,Martins,nsantos@yahoo.com.br,45 1370-7864,Webinar,,2024-02-29T21:31:02.967519
+LD-A22FD8BC,Ágatha Novaes,Cirino,brayanmendonca@bol.com.br,37 4579-8625,Referral,,2024-11-10T12:41:07.727331
+LD-48608683,Matheus Pastor,,marcelasales@gmail.com,+55 73 4416-7800,Cold Call,,2026-03-28T11:12:52.708185
+LD-5562C916,Maria Flor da Costa,,vitor-gabriel74@live.com,+55 33 6364-1795,Cold Call,,2024-09-05T02:56:56.492461
+LD-D65B1021,Ana Sophia da Conceição,Rezende Ribeiro S/A,maria-helenacampos@terra.com.br,92 9253-0517,Organic Search,,2025-05-19T08:41:23.078023
+LD-AF6118B9,Dra. Olivia Nascimento,Siqueira,zcamargo@outlook.com.br,67 6540-7557,Paid Social,AD-20755B83,2025-12-12T13:14:42.515679
+LD-CF7ADFA7,Kevin Monteiro,,maria-isis76@gmail.com,+55 95 7030-6232,Paid Social,AD-A5E06065,2024-11-05T09:54:30.826673
+LD-AADC3B9F,Thales Caldeira,,da-cruzjoao-felipe@uol.com.br,+55 63 4500-4395,Paid Social,AD-995B2FE4,2024-09-25T11:00:48.512702
+LD-333FC892,Antony Moura,Aparecida - ME,danilomoreira@hotmail.com,74 3949-6504,Cold Call,,2024-06-04T17:00:01.549639
+LD-A91B17F2,Sophie Aparecida,da Conceição - EI,maria-luisanovais@uol.com.br,+55 95 9294-1656,Paid Social,AD-E881F4F9,2024-08-10T03:40:24.454814
+LD-2E905C53,Ana Sophia Cassiano,,ipimenta@uol.com.br,+55 69 0857-6635,Webinar,,2025-10-30T22:36:13.592125
+LD-36FE43D1,Anthony Gabriel Pimenta,,carlos-eduardo04@gmail.com,+55 84 0028-0013,Cold Call,,2024-03-21T03:36:18.141638
+LD-AD7C12D9,Carlos Eduardo Porto,Peixoto - ME,monteiroana-vitoria@uol.com.br,+55 84 7923-6584,Webinar,,2025-12-29T18:32:11.144167
+LD-A4052867,Dra. Ana Julia Ramos,Cavalcante da Rosa S/A,antonellanascimento@gmail.com,+55 14 2100-1870,Cold Call,,2024-04-14T15:07:53.150421
+LD-0F458BA5,Ana Beatriz Rocha,,heloisabarros@terra.com.br,11 5373-2270,Paid Search,AD-558F8A71,2026-10-07T19:54:24.886033
+LD-42312D7B,Emanuella Pereira,Santos,da-rosagabriela@bol.com.br,32 8926-6931,Webinar,,2025-05-20T23:03:29.858798
+LD-6BA8319C,Maria Flor Sales,,anna-liz81@terra.com.br,+55 82 9285-4737,Referral,,2026-09-22T00:51:23.111316
+LD-A605CF0F,Ana Lívia Viana,Moraes,ana-vitoria62@outlook.com.br,93 9964-4952,Cold Call,,2026-03-22T07:33:14.904926
+LD-F87DD57A,Marina Ribeiro,,ecarvalho@live.com,+55 21 7456-1128,Organic Search,,2023-11-01T16:42:48.562655
+LD-A90F9E12,Dr. Enzo Gabriel Moreira,,rafaeldias@terra.com.br,66 2959-1319,Paid Social,AD-6B270ECD,2024-08-10T01:33:12.595346
+LD-0309AF20,Vicente da Mata,,vitoriapacheco@outlook.com.br,89 2922-0412,Organic Search,,2026-07-05T03:26:01.038345
+LD-53732B2A,Ana Lívia Cunha,,luarasilveira@uol.com.br,79 0886-0583,Paid Social,AD-C32953C3,2025-12-19T00:57:29.920786
+LD-DF803939,Lunna Albuquerque,Fernandes Moura S.A.,evelyn83@hotmail.com,98 4122-6303,Paid Social,AD-5F1244BD,2026-10-03T18:13:31.441827
+LD-844D1F73,Sr. Ravi Borges,da Cunha da Rosa S/A,bpires@gmail.com,+55 14 0991-8690,Referral,,2026-07-18T18:45:43.436620
+LD-7910B3EE,Evelyn da Rocha,Aparecida - EI,isadora99@icloud.com,35 7593-8588,Paid Search,AD-E3DDCCDB,2026-05-28T04:31:32.428500
+LD-93E16C8D,Hadassa Teixeira,,sara10@bol.com.br,+55 45 7747-9443,Organic Search,,2024-11-07T10:05:24.457929
+LD-A7245123,Srta. Raquel Costela,da Luz,jesusravi-lucca@icloud.com,74 4409-5290,Organic Search,,2025-02-21T21:08:14.897948
+LD-C30DB5A2,Antony da Costa,Rocha Ltda.,dom83@icloud.com,27 5321-1535,Cold Call,,2025-04-22T02:50:17.683092
+LD-9D89ABCF,Joana Porto,,correiasarah@outlook.com.br,+55 15 4518-3744,Referral,,2024-09-15T01:56:56.607301
+LD-16464667,Maria Fernanda Silva,,nunesbarbara@uol.com.br,66 0463-1464,Organic Search,,2025-07-19T19:51:48.484935
+LD-F7A3FF51,Beatriz Vasconcelos,Barbosa,costamelissa@gmail.com,+55 89 0744-0711,Paid Social,AD-AC8B8A5A,2026-09-09T16:56:39.371692
+LD-E3F5D880,Arthur Miguel Alves,,mda-mata@terra.com.br,+55 24 2505-4429,Cold Call,,2025-05-22T22:40:59.518614
+LD-05FCC0D7,Lunna Abreu,,marinajesus@yahoo.com.br,+55 16 2807-6810,Referral,,2025-11-14T18:46:04.661635
+LD-0F1198A4,Nathan Oliveira,Pereira,unascimento@gmail.com,77 8252-2798,Cold Call,,2024-05-28T13:59:09.057837
+LD-0396500A,Julia da Cunha,,ncasa-grande@bol.com.br,+55 31 7665-1996,Webinar,,2023-12-23T17:28:04.734790
+LD-4FA6FD82,Cauê Câmara,Jesus,mbrito@terra.com.br,71 9139-1955,Referral,,2025-08-08T10:09:50.879836
+LD-F943CA0C,Maria Sophia Montenegro,Gonçalves S/A,diego17@outlook.com.br,+55 77 6938-2205,Referral,,2024-07-27T19:29:01.400176
+LD-49D5C31B,Alice Fernandes,,benjaminrios@yahoo.com.br,+55 34 9783-0617,Cold Call,,2025-10-30T04:47:33.924762
+LD-1709365C,Caleb Melo,Carvalho Rios e Filhos,esther84@hotmail.com,+55 68 2910-1864,Referral,,2026-10-06T13:46:50.939490
+LD-C890C749,Clarice Araújo,,davi-miguel81@uol.com.br,44 3786-5485,Referral,,2026-09-26T19:53:05.047818
+LD-A4282B35,Luiz Gustavo Fernandes,Nogueira - ME,nogueiragabriela@terra.com.br,+55 99 1938-8486,Paid Search,AD-984E108C,2026-07-30T08:23:37.394305
+LD-DA12D298,Alana das Neves,,cbarros@uol.com.br,61 7148-6235,Organic Search,,2024-03-30T00:07:16.401948
+LD-E4FADD0F,Josué Mendes,,da-pazayla@terra.com.br,64 1172-4779,Paid Social,AD-E12D7187,2024-02-29T00:28:44.677857
+LD-DABF9867,Maysa Azevedo,Rocha Souza - EI,peixotodavi-lucca@bol.com.br,+55 28 4564-5081,Paid Search,AD-00464353,2024-09-28T17:42:27.525403
+LD-E17FACE2,Julia Ferreira,,qviana@hotmail.com,+55 49 5155-7668,Cold Call,,2024-04-06T08:58:39.337186
+LD-AFB673DF,Thiago Lopes,Farias - ME,nsiqueira@uol.com.br,69 2735-3946,Cold Call,,2025-10-25T02:49:34.800554
+LD-C47D4AB4,Bárbara Cavalcante,Santos - EI,mcassiano@uol.com.br,49 7018-7341,Webinar,,2023-10-24T03:43:52.750565
+LD-2E777177,Ayla Camargo,,kaiquesa@bol.com.br,46 3519-3887,Referral,,2025-08-01T02:38:51.618653
+LD-FDBDC128,Dr. Yago Machado,,vazevedo@bol.com.br,19 0094-2121,Paid Search,AD-3912AE05,2024-09-28T04:44:09.040511
+LD-B6A6BDAF,Dra. Alexia Castro,Pinto S.A.,lavinia32@live.com,53 1883-9999,Referral,,2025-12-05T03:51:25.050040
+LD-1EB622FE,Alana Pastor,,gribeiro@terra.com.br,+55 38 8043-5210,Webinar,,2025-07-17T14:51:33.387079
+LD-3939FC1E,Nicole Gomes,Novais Marques S.A.,julia71@uol.com.br,65 8715-0934,Cold Call,,2024-02-04T05:29:27.221162
+LD-12CFB3B7,Maria Alice Nogueira,da Cruz,nataliaporto@icloud.com,+55 99 3700-2031,Webinar,,2026-01-12T04:01:40.409948
+LD-275C1D52,Sra. Clara Mendonça,,guilherme33@bol.com.br,81 9118-7315,Referral,,2025-11-30T20:32:05.205384
+LD-7FD29F71,Ana Laura Martins,,liam40@gmail.com,62 3358-0172,Paid Social,AD-D7B7B1F2,2025-05-20T01:11:57.130346
+LD-3BB2C914,Sr. Benício Pinto,,cardososamuel@hotmail.com,74 8801-7826,Cold Call,,2026-08-16T17:55:34.349498
+LD-A8F6B6DF,Théo Mendes,Alves,davi-miguelcorreia@outlook.com.br,75 2506-7508,Paid Search,AD-CD057B08,2026-08-17T21:55:56.456111
+LD-5AB0CA53,Maria Fernanda Viana,Lima,ana-julia10@bol.com.br,85 2711-2418,Referral,,2024-06-05T09:21:28.715522
+LD-8D777399,Mariana Cavalcanti,,tsa@hotmail.com,18 3180-1146,Webinar,,2025-11-27T03:47:12.860919
+LD-68A1868D,Luiz Miguel Rezende,,barbara81@terra.com.br,+55 82 2301-5059,Webinar,,2025-04-15T14:13:53.028753
+LD-FC770DF3,Vitória Novaes,,theodoro17@gmail.com,+55 49 4508-1030,Webinar,,2025-09-04T17:57:00.538558
+LD-0A9C37F6,Dr. André Cavalcante,,montenegrozoe@live.com,44 4858-1287,Paid Search,AD-FA2397C3,2026-07-29T03:27:43.929615
+LD-FF6BC1E5,Francisco Aparecida,,raragao@yahoo.com.br,+55 12 2683-2884,Paid Search,AD-4AC824E6,2024-11-05T01:16:03.249503
+LD-9C1A977A,Otávio Campos,,avasconcelos@outlook.com.br,+55 62 8230-3942,Cold Call,,2024-03-06T18:22:27.825089
+LD-4EF1755A,Luiza da Mata,Vieira Ltda.,enzo71@uol.com.br,+55 12 7461-0564,Organic Search,,2026-04-04T10:45:54.737726
+LD-89EA8CE4,Bárbara Campos,Brito,matteo32@uol.com.br,+55 24 4803-7596,Referral,,2023-12-22T11:10:14.157475
+LD-C70F5FD0,Murilo Vasconcelos,da Paz Lima S.A.,souzaana-sophia@outlook.com.br,11 1011-5520,Cold Call,,2025-03-19T22:23:03.949524
+LD-4E595AB3,Isaque Costela,Moreira e Filhos,isisgarcia@gmail.com,92 1835-3309,Paid Search,AD-92D27CAE,2025-10-12T16:14:05.822490
+LD-C5BA9C0C,Luiz Otávio da Costa,,esilveira@uol.com.br,21 6066-8837,Paid Social,AD-6B270ECD,2024-06-21T05:35:30.746883
+LD-FDF2C2DB,Luiz Fernando Martins,,juliana45@bol.com.br,51 5054-5488,Paid Social,AD-D089F653,2024-09-22T22:03:26.453727
+LD-B0CC5139,João Vitor Aparecida,,hda-mota@outlook.com.br,+55 62 0422-6352,Cold Call,,2026-07-07T22:27:40.090083
+LD-351B4FC9,Aurora Pastor,,valentina48@terra.com.br,+55 67 0082-1532,Webinar,,2024-11-19T01:10:46.866414
+LD-7C2EAFA7,Vitor Hugo Jesus,,barbosapietro@gmail.com,51 6447-0732,Cold Call,,2025-08-28T15:29:29.792249
+LD-C8079840,Samuel Cavalcanti,,enzomarques@icloud.com,+55 22 7089-1353,Webinar,,2026-01-24T15:09:04.909998
+LD-95B52305,Oliver Marques,Oliveira,davi-lucca89@bol.com.br,+55 62 9904-0235,Referral,,2025-09-25T05:14:13.251035
+LD-2CA2096D,Miguel Alves,,theosa@hotmail.com,+55 53 9790-9637,Webinar,,2024-03-13T14:41:50.486588
+LD-C59AA958,Isabella Sá,,ian76@uol.com.br,15 3896-8605,Organic Search,,2024-04-13T07:40:27.850374
+LD-9426F454,Sr. Ravi Cunha,,andrejesus@bol.com.br,+55 97 3825-1060,Webinar,,2025-09-24T06:25:10.286675
+LD-C90062AF,Bárbara Vasconcelos,,agathateixeira@live.com,84 5464-9337,Webinar,,2024-12-28T13:47:21.706245
+LD-396C272A,Asafe Abreu,,garciaotto@uol.com.br,31 0319-9324,Cold Call,,2026-09-09T16:29:56.085671
+LD-E943FB19,Dr. Eduardo Porto,,siqueiraoliver@yahoo.com.br,0500 223 9970,Webinar,,2025-11-26T19:28:22.738788
+LD-153D34EB,Erick Alves,Freitas,leandrolopes@hotmail.com,22 0296-8042,Paid Social,AD-91297035,2026-04-04T17:43:21.193114
+LD-E3726F29,Pedro Lucas Rezende,,kbarbosa@uol.com.br,88 7719-2105,Paid Social,AD-0D2E3025,2024-04-28T09:19:30.047640
+LD-59273841,Sr. Breno Duarte,,hadassa67@hotmail.com,74 9090-4515,Organic Search,,2024-08-04T04:57:07.999008
+LD-DB3A3E62,Sra. Vitória Cardoso,,joao-felipemoraes@gmail.com,18 9398-7483,Paid Social,AD-3912AE05,2024-09-26T20:40:53.174472
+LD-4BCECC6D,Nina Pires,,ccamargo@hotmail.com,43 3781-8902,Paid Search,AD-08B5CEAD,2025-07-17T02:53:35.690418
+LD-0DBD1F33,Alice Fogaça,,sofiagarcia@icloud.com,42 3172-5230,Webinar,,2026-06-18T11:47:00.589122
+LD-36DAAFA4,Enzo da Costa,Carvalho da Luz e Filhos,aporto@hotmail.com,+55 63 4505-9655,Cold Call,,2026-04-30T19:54:40.632640
+LD-CA843271,Sra. Manuella Sá,,hpacheco@terra.com.br,0800 481 0688,Referral,,2026-04-07T07:28:39.207980
+LD-4A2D0CC4,Carolina Nunes,Brito,vitor-gabriel93@terra.com.br,11 4155-6778,Organic Search,,2024-08-17T11:40:58.862758
+LD-B48B642A,Esther Freitas,Pires Vargas e Filhos,rafael80@yahoo.com.br,+55 99 7429-7631,Paid Social,AD-CB6E7A3D,2024-04-20T09:07:56.185206
+LD-049E318C,Fernando Castro,,pedro-lucasramos@live.com,91 5606-9777,Paid Search,AD-E3DDCCDB,2024-09-06T17:17:30.607492
+LD-D3B4A9C9,Giovanna Marques,,ycassiano@bol.com.br,22 7501-9583,Organic Search,,2026-02-20T17:39:20.099975
+LD-1CE703AB,Ana Julia Castro,Gomes,gustavo00@hotmail.com,+55 99 3190-0672,Paid Social,AD-AC8B8A5A,2026-08-22T03:48:07.363535
+LD-3147BAC4,Ian Rocha,,maria-eduardateixeira@gmail.com,+55 95 7896-6791,Paid Social,AD-91297035,2024-09-15T21:54:18.662175
+LD-52323049,Catarina Cassiano,,lopesdaniela@outlook.com.br,+55 87 8037-0908,Organic Search,,2024-11-04T17:38:31.220153
+LD-1F1A6C7B,Liz Macedo,Cardoso,sophie01@hotmail.com,+55 73 7145-8235,Cold Call,,2026-08-29T18:49:33.048215
+LD-04D23433,Luiz Otávio Cavalcanti,,arthur-miguelpires@hotmail.com,77 3159-6615,Organic Search,,2025-11-27T04:32:55.656541
+LD-116CC96B,Dr. Juan Barros,,henry25@hotmail.com,62 0917-5943,Paid Search,AD-6798B356,2025-11-13T08:09:12.439006
+LD-F46CA3A0,Srta. Beatriz Vargas,,rafaelda-mota@yahoo.com.br,48 5281-9780,Cold Call,,2025-05-08T19:53:59.292056
+LD-14EDA02D,Alana Nunes,,carolinaoliveira@yahoo.com.br,65 0640-0352,Referral,,2025-04-03T21:06:48.222476
+LD-AAC92309,Alícia da Luz,Sampaio,luiz-miguelnovais@icloud.com,+55 31 0868-0512,Webinar,,2025-04-09T07:43:41.964697
+LD-A78F6808,Isabela Moura,,sguerra@gmail.com,+55 19 0907-5808,Paid Social,AD-92D27CAE,2024-01-16T07:47:13.330255
+LD-E179C5BE,Hellena da Mota,,siqueiramaria-vitoria@bol.com.br,+55 73 0053-1239,Referral,,2024-03-13T06:27:42.828500
+LD-2880FD59,Nathan Correia,,viniciusnovaes@uol.com.br,22 3479-4277,Paid Search,AD-C9BE5B21,2026-04-13T14:09:23.131289
+LD-3F66133A,Sophie Fonseca,,sabrinaduarte@icloud.com,67 6473-1127,Paid Search,AD-6798B356,2026-06-05T11:51:05.954995
+LD-D344367D,Emanuel Souza,,nuneslais@yahoo.com.br,97 5681-4011,Paid Social,AD-1A646648,2023-12-20T17:28:46.583442
+LD-CBF7716C,Calebe Rodrigues,Moraes e Filhos,abreuemilly@terra.com.br,+55 41 4478-2672,Paid Search,AD-6798B356,2025-07-11T01:59:00.321396
+LD-2FFA50DF,Joana Novaes,,pastormilena@bol.com.br,+55 21 4374-5659,Organic Search,,2025-06-19T21:10:54.200220
+LD-36DA1BED,Lunna Carvalho,Castro,cavalcantevinicius@terra.com.br,+55 17 4765-9769,Referral,,2026-10-17T17:30:37.771662
+LD-BC0CD08D,Srta. Antonella Araújo,Pires - ME,freitasvicente@live.com,32 6611-1893,Webinar,,2023-12-29T04:54:59.404413
+LD-71F62357,Dom Câmara,Cavalcanti,gabrielamarques@gmail.com,85 7698-9069,Paid Search,AD-EDA253DA,2026-05-15T13:16:31.188020
+LD-80453364,Gael Henrique Freitas,Macedo S/A,maria-alice30@bol.com.br,+55 81 9520-3818,Paid Social,AD-47DB7125,2025-02-24T12:55:49.847696
+LD-97D6797A,Gabriel Rodrigues,,apollonunes@icloud.com,85 2683-9537,Paid Search,AD-558F8A71,2023-11-07T12:00:52.029013
+LD-0B0FF314,Bárbara Costa,Sampaio,gda-conceicao@icloud.com,+55 65 4205-9459,Paid Social,AD-59819505,2025-03-12T18:09:37.978196
+LD-C8296E6A,Dra. Maria Alice Gomes,Ferreira Azevedo Ltda.,rebecavieira@yahoo.com.br,24 1086-5479,Cold Call,,2024-03-26T02:00:10.876994
+LD-50E8F108,Maria Alice Costela,da Cruz,caio21@uol.com.br,87 7238-6041,Organic Search,,2025-12-19T06:01:05.079920
+LD-B68C4B47,Vitor Gabriel Moreira,Rios S/A,bellavargas@gmail.com,+55 92 8446-2610,Paid Search,AD-758ADADF,2025-07-19T19:13:42.157684
+LD-95616A55,Ana Laura Oliveira,Lima,gsilva@icloud.com,99 1207-5484,Paid Social,AD-00464353,2025-09-04T23:24:27.495396
+LD-55AA98BC,Daniela Sales,,emanuel18@uol.com.br,+55 32 3017-1000,Webinar,,2025-12-06T17:56:08.979744
+LD-E6FF8D0E,Emanuel Santos,,mnovaes@bol.com.br,0300 445 2980,Paid Search,AD-4AC824E6,2025-12-29T16:03:49.460807
+LD-BF31A0DC,José Pedro Borges,Cunha,sara32@outlook.com.br,+55 16 6703-6863,Paid Social,AD-60F0E476,2024-06-14T13:34:26.272629
+LD-313F0061,Maria Pires,,jose-miguel99@icloud.com,+55 65 1844-6057,Cold Call,,2024-07-22T03:30:52.462879
+LD-9D1C61FA,Ester Moreira,Fonseca,cardosoana-clara@bol.com.br,28 8700-5574,Referral,,2024-10-24T13:43:51.377141
+LD-CEA2C998,José Machado,Rios - ME,mirellaporto@hotmail.com,74 0365-1072,Webinar,,2024-01-19T19:08:15.157874
+LD-F7153A78,Larissa Barbosa,,diogo56@icloud.com,+55 63 7125-7169,Paid Social,AD-59819505,2024-12-05T07:26:53.249111
+LD-BD290A70,Manuella Caldeira,Carvalho,gomesgabrielly@uol.com.br,+55 22 2573-9176,Paid Social,AD-C9BE5B21,2024-04-24T07:13:59.405738
+LD-28CCF1D9,Lavínia Nogueira,Ramos - EI,ejesus@yahoo.com.br,13 3202-2800,Cold Call,,2024-09-11T22:44:16.556113
+LD-E75C3A38,Sra. Isabel Moreira,,sacaleb@gmail.com,55 4439-6448,Webinar,,2024-09-08T07:23:29.025929
+LD-309B5882,Isabel Mendonça,,leaoanthony@gmail.com,+55 18 7514-4677,Cold Call,,2025-12-30T15:15:23.628098
+LD-7091B759,Emanuella Cassiano,Cunha,kcavalcante@uol.com.br,+55 11 2454-3461,Referral,,2026-05-13T17:53:47.970161
+LD-05697B0E,Enrico Pereira,Montenegro Montenegro - ME,beatrizdas-neves@hotmail.com,+55 62 3453-9370,Referral,,2026-10-09T16:55:33.332142
+LD-B5921B9F,Daniel Araújo,Ribeiro Albuquerque - ME,ana-luiza38@gmail.com,22 3850-4804,Organic Search,,2026-06-06T15:36:51.249659
+LD-756E9EB2,Gabriel da Cruz,das Neves Sá S/A,agarcia@yahoo.com.br,93 8916-0170,Cold Call,,2024-02-29T13:15:08.828660
+LD-7DA45ADA,Sra. Júlia da Rosa,Vasconcelos,otto84@gmail.com,+55 86 5838-3776,Organic Search,,2025-04-23T11:17:01.931244
+LD-4F3D57A7,Isabella Duarte,Ribeiro,pereiramelissa@bol.com.br,+55 16 2047-6694,Paid Social,AD-6B270ECD,2024-02-08T19:14:47.083579
+LD-5C7DA17F,Maria Júlia Camargo,,nogueiraluiz-gustavo@uol.com.br,+55 95 4984-0131,Referral,,2024-09-26T03:17:15.306013
+LD-2AB46F2E,Marcos Vinicius da Luz,,mmendonca@outlook.com.br,47 4326-3832,Referral,,2024-12-27T18:54:19.532334
+LD-DFAC3663,Rafaela Vargas,Montenegro e Filhos,guilherme55@yahoo.com.br,+55 71 7006-2613,Cold Call,,2025-02-17T22:13:53.644046
+LD-D6A7055A,Heloísa das Neves,,joao-pedrocaldeira@gmail.com,+55 54 1125-0759,Paid Social,AD-C32953C3,2025-05-25T01:35:58.419309
+LD-08C32F60,Rafaela Jesus,,isadorarodrigues@bol.com.br,61 1005-0492,Paid Social,AD-C32953C3,2024-10-13T15:34:24.716865
+LD-03D70A55,João Mendes,,enzovieira@icloud.com,54 2266-0077,Paid Social,AD-B4337A63,2023-12-18T23:55:59.255608
+LD-D7E1933E,Yuri Moura,,marcelanunes@uol.com.br,79 4288-6672,Webinar,,2026-04-02T18:23:20.684042
+LD-84CCCC57,Juliana Vasconcelos,,mathias51@yahoo.com.br,43 3157-2197,Referral,,2024-04-11T08:58:53.932492
+LD-4AF25209,Augusto Brito,,vianahenry@live.com,67 4505-0418,Paid Social,AD-1B2A2E4C,2025-03-19T10:09:35.348276
+LD-B6511FC9,Caleb Alves,,danielaaraujo@bol.com.br,61 1519-4281,Organic Search,,2023-11-13T02:39:04.891810
+LD-257847A2,Isabela Novais,,jguerra@gmail.com,53 5297-1076,Paid Search,AD-45D26606,2024-11-14T12:47:19.659143
+LD-15FE893E,Letícia Campos,,ferreiraana-vitoria@bol.com.br,85 3494-9156,Webinar,,2023-11-14T21:14:40.840528
+LD-A925A38D,Isabela Fonseca,,scirino@hotmail.com,92 0919-1882,Webinar,,2025-09-29T17:50:24.322120
+LD-9F474504,Caio Nunes,,enzocunha@terra.com.br,17 2724-4356,Paid Search,AD-A5E06065,2025-03-10T16:43:56.561208
+LD-D6BF7A75,Davi Lucca Rios,Costa - ME,ana-lauraaraujo@icloud.com,51 7982-5395,Webinar,,2026-06-09T02:45:29.029705
+LD-E9678525,Sra. Liz Fernandes,,enzo-gabrielnascimento@bol.com.br,+55 98 4421-0321,Webinar,,2024-01-02T12:28:02.534282
+LD-C3A6298D,Vitória Souza,,nataliada-cruz@yahoo.com.br,0300 957 5053,Paid Search,AD-55C21A10,2025-01-28T06:45:52.531352
+LD-22EFAE7A,Ana Liz Sampaio,Pastor Farias S/A,novaespedro@gmail.com,+55 61 4700-9159,Webinar,,2023-12-28T21:41:05.335896
+LD-BA64A352,Maria Júlia Costa,,oda-luz@outlook.com.br,64 0006-2973,Paid Search,AD-E12D7187,2025-06-20T03:01:04.141610
+LD-315511A8,Luiz Henrique Lopes,,maria-luizanascimento@uol.com.br,+55 55 8296-5042,Cold Call,,2026-03-09T19:16:54.993606
+LD-EC4CE975,Pietra Andrade,,varaujo@uol.com.br,75 2305-4823,Paid Social,AD-984E108C,2024-10-24T02:32:08.966625
+LD-91C0E576,Emilly Fernandes,,ana-cecilia47@uol.com.br,84 2332-2251,Webinar,,2025-10-17T12:16:02.424443
+LD-6E73370C,Antony Sampaio,,gcarvalho@gmail.com,+55 53 9030-3613,Organic Search,,2025-11-11T08:24:05.514701
+LD-28B93153,Oliver Duarte,,luiz-otavioporto@icloud.com,74 4611-6297,Referral,,2025-07-24T11:43:58.826319
+LD-25A9549A,Amanda da Rocha,Camargo,josuemachado@live.com,83 1979-7056,Paid Search,AD-E12D7187,2024-02-17T16:57:18.499078
+LD-55EF4534,Joana Costa,,mirellacasa-grande@uol.com.br,+55 67 5915-4916,Paid Search,AD-E37EA4F2,2026-03-12T02:12:57.327725
+LD-DE45372D,Aylla Moreira,Silva,davi-lucasfreitas@gmail.com,+55 62 8084-2766,Organic Search,,2025-06-17T03:00:56.644403
+LD-30D33071,Vitor Gabriel Cirino,,maya39@bol.com.br,98 4775-6812,Referral,,2024-02-14T06:29:27.841884
+LD-46B2C554,Antônio Silveira,,ana-luizaramos@hotmail.com,+55 37 4764-3086,Webinar,,2024-08-06T00:44:00.298667
+LD-D917270C,Srta. Juliana Viana,Ramos,da-cruzagatha@yahoo.com.br,38 4864-7330,Cold Call,,2025-06-22T17:19:43.477831
+LD-2F5D3DC0,Leonardo Pimenta,Lima e Filhos,marcelamendes@terra.com.br,67 2932-6535,Webinar,,2025-07-13T15:43:20.833495
+LD-BBF59BBB,Yan Rodrigues,,rochaana-carolina@uol.com.br,17 6081-6699,Paid Social,AD-E12D7187,2024-10-22T03:24:24.150033
+LD-E4A022E8,Maitê Mendonça,Casa Grande e Filhos,lucas14@icloud.com,+55 65 4851-9213,Paid Social,AD-758ADADF,2026-01-11T05:58:18.943204
+LD-6E060742,Bianca Pereira,,kamilly30@uol.com.br,82 4669-1435,Cold Call,,2025-03-21T01:15:18.841131
+LD-EEF08523,José Miguel Teixeira,Vargas,jadeaparecida@uol.com.br,0800 585 6126,Paid Social,AD-E881F4F9,2024-05-30T05:17:24.465115
+LD-7F285E52,Leandro Araújo,,brayan92@live.com,45 0036-4051,Paid Search,AD-91297035,2023-11-09T00:38:08.068851
+LD-124F1502,Elisa Gomes,,borgesbruna@yahoo.com.br,38 2805-6585,Organic Search,,2024-05-15T04:20:16.203179
+LD-3E154C60,Rael Monteiro,,da-pazevelyn@bol.com.br,49 8261-7549,Organic Search,,2023-11-24T16:12:56.339955
+LD-AD6A0EA5,Ana Lívia Mendes,,knovais@hotmail.com,+55 67 2150-9006,Cold Call,,2025-07-05T13:09:38.642125
+LD-C8C08D31,Melina Borges,Porto,maria-ceciliada-rocha@outlook.com.br,+55 45 2068-7576,Referral,,2026-05-11T22:19:18.467500
+LD-0551FDDA,Maria Fernanda Martins,Carvalho,marquesana-luiza@icloud.com,+55 37 6258-7175,Webinar,,2026-06-25T02:36:54.642577
+LD-C147CC32,Sra. Pietra Correia,,ana-cecilia88@live.com,+55 12 2691-0386,Referral,,2025-06-07T14:04:56.157727
+LD-06F5B4D6,Kaique da Paz,,ana-claranogueira@uol.com.br,65 5114-9651,Paid Search,AD-558F8A71,2026-10-12T00:26:40.328462
+LD-F2591ECF,Maria Liz Monteiro,,martinsbenjamin@outlook.com.br,+55 74 9547-1900,Cold Call,,2025-06-18T01:53:00.828120
+LD-05DD0FD2,Leonardo Peixoto,da Paz,joseteixeira@live.com,+55 85 9140-0562,Referral,,2025-08-15T20:49:40.483840
+LD-02A8E47C,Lucas Cardoso,Aparecida Teixeira - EI,ryanda-paz@icloud.com,83 4477-2006,Referral,,2024-12-12T00:58:49.204044
+LD-D1184037,Pedro Henrique Lopes,,casa-grandevalentim@yahoo.com.br,98 0424-1968,Paid Search,AD-558F8A71,2024-03-06T02:49:00.942267
+LD-008E664C,Marcos Vinicius Souza,Ferreira Araújo - EI,pereiraheloisa@hotmail.com,+55 91 2900-0636,Paid Social,AD-20755B83,2026-04-25T10:56:37.078929
+LD-4749528E,Dr. Antony Carvalho,Martins,caldeiracaroline@outlook.com.br,83 4577-1977,Organic Search,,2024-02-04T02:50:27.298595
+LD-838BEFE9,Dante Mendes,,da-rosafernando@hotmail.com,+55 27 2903-1758,Referral,,2025-01-19T22:40:13.199376
+LD-DA3E226B,Rafael Leão,Cunha Vieira - ME,manuella38@bol.com.br,95 5860-6646,Organic Search,,2026-08-23T23:00:23.120540
+LD-92C170F7,Manuela da Mota,Melo,leaoayla@gmail.com,+55 34 4680-3541,Paid Social,AD-758ADADF,2025-05-06T18:29:43.595379
+LD-8EF943BA,Maria Laura Gomes,,rafaelateixeira@hotmail.com,84 7024-4539,Cold Call,,2024-04-06T16:05:36.815171
+LD-974F8E5F,Letícia Pimenta,,barbara21@live.com,77 8827-6904,Referral,,2023-12-17T06:14:28.167349
+LD-A5D829C3,Pietra Cirino,,svargas@hotmail.com,62 4068-0579,Referral,,2024-04-30T20:48:52.759717
+LD-D5F8DB1D,Davi Miguel Novaes,,benicio08@hotmail.com,87 8966-0033,Webinar,,2025-09-02T20:08:37.133699
+LD-9E5EFAF5,Otto Camargo,,ocarvalho@icloud.com,27 6915-3115,Webinar,,2024-03-06T13:16:19.170055
+LD-53076449,Gustavo Moreira,Costa,correiafernando@outlook.com.br,+55 28 0568-1743,Referral,,2025-04-08T20:05:17.693248
+LD-14A29CA8,Gael Pires,Nogueira Viana - EI,alvesjose@terra.com.br,+55 88 2940-3784,Organic Search,,2024-01-31T04:30:50.511337
+LD-12C1F403,Luan Jesus,,lucas52@terra.com.br,+55 37 0899-8545,Paid Social,AD-47DB7125,2026-02-20T05:13:03.420076
+LD-11E8D584,Léo Andrade,,jose-miguelbrito@icloud.com,19 0370-7986,Organic Search,,2026-06-14T00:06:48.126892
+LD-0E14B578,Maria Laura Garcia,Duarte Abreu - ME,borgesvinicius@gmail.com,+55 81 3437-0088,Paid Social,AD-EFAF5B39,2023-11-20T06:52:00.021371
+LD-9166F519,Gael Henrique Cavalcante,Duarte Farias S.A.,costamaria-eduarda@outlook.com.br,+55 81 1475-6331,Webinar,,2026-05-04T23:32:33.784942
+LD-7EBFAC2B,Erick Alves,Cirino Ribeiro S.A.,barrosjoao-guilherme@bol.com.br,43 5646-5700,Webinar,,2023-12-13T05:48:29.239106
+LD-C474EB6E,Sra. Nina Freitas,,maria-florjesus@live.com,+55 35 5222-4516,Referral,,2026-06-17T15:57:06.299221
+LD-54FA2724,Sr. João Miguel Brito,Melo Santos Ltda.,kfonseca@gmail.com,+55 61 4596-3299,Webinar,,2025-11-22T01:01:48.918259
+LD-1F660817,Daniel Cirino,,ravi-luccaribeiro@outlook.com.br,99 4441-0212,Cold Call,,2025-01-02T05:15:40.022286
+LD-12299993,Milena Gonçalves,,eda-mata@outlook.com.br,+55 62 2183-2104,Referral,,2024-09-05T19:17:26.316407
+LD-5C6AB77C,Allana Marques,,rael47@yahoo.com.br,+55 84 2223-3113,Organic Search,,2026-07-31T04:12:23.306839
+LD-0374C52C,Diego Moraes,,lopesnina@outlook.com.br,+55 49 8158-2241,Webinar,,2024-06-25T09:49:16.785905
+LD-778049FB,Bella Vieira,,allanateixeira@outlook.com.br,34 9400-3017,Organic Search,,2026-05-01T23:48:47.798303
+LD-FFED7793,Dr. Luiz Gustavo Vasconcelos,Barbosa,sampaioayla@uol.com.br,74 3243-1746,Referral,,2024-09-29T09:09:38.628254
+LD-F63F2E6E,Amanda da Conceição,Barbosa - ME,mayada-paz@uol.com.br,+55 16 6487-7672,Referral,,2024-06-03T14:11:28.763432
+LD-BD19C8FD,Thales Castro,,tcaldeira@gmail.com,22 4084-2538,Cold Call,,2025-08-31T03:39:18.097688
+LD-8A2F6DF4,Luiz Fernando da Costa,,agathada-rosa@yahoo.com.br,+55 37 0516-7865,Organic Search,,2023-12-20T13:51:40.657677
+LD-ABC4EC2D,Giovanna da Paz,,moreiraana-cecilia@hotmail.com,+55 34 4379-5425,Organic Search,,2023-11-03T10:08:40.427484
+LD-EE2FF4EF,Letícia Teixeira,da Luz,analima@icloud.com,+55 12 6774-2776,Paid Search,AD-00464353,2024-10-05T07:27:39.859921
+LD-DA5500A6,Léo Pires,Vieira S/A,otto88@terra.com.br,+55 85 9857-6139,Organic Search,,2025-08-03T21:39:40.319985
+LD-C3532C41,Luigi Abreu,da Cunha,sophiafarias@live.com,+55 83 7652-3489,Referral,,2026-05-27T02:26:50.096578
+LD-A21C6B2A,Davi Miguel Vargas,Cunha,da-rosamarcos-vinicius@terra.com.br,+55 61 8593-3439,Paid Search,AD-00464353,2025-12-07T07:11:11.876942
+LD-A2C9FA5C,Mariane Moura,Cardoso,hvargas@terra.com.br,+55 75 3843-0743,Organic Search,,2023-11-29T13:43:13.952522
+LD-51176125,Miguel Camargo,,garciamatheus@live.com,17 6593-6584,Referral,,2025-08-11T22:59:11.031760
+LD-EF50BE70,Vitor Hugo Pinto,Oliveira e Filhos,zpereira@uol.com.br,91 2648-0296,Webinar,,2026-07-05T08:35:26.649745
+LD-E567BAA9,Pietro Fonseca,Garcia Fernandes - EI,oborges@bol.com.br,99 5434-0824,Webinar,,2025-01-18T21:34:33.707197
+LD-097D3489,Sara Dias,Carvalho - ME,siqueiravitor@uol.com.br,0900 890 3061,Paid Social,AD-8AF54923,2026-04-29T11:12:26.073462
+LD-82960516,Luara Brito,,joao-gabriel73@uol.com.br,43 7371-1890,Paid Social,AD-6798B356,2025-07-30T19:44:45.121330
+LD-3A115169,Sr. Danilo Novais,,portoyuri@bol.com.br,0900 772 5032,Referral,,2023-11-30T11:06:58.184161
+LD-CF22F6B1,Murilo das Neves,Costa e Filhos,mda-luz@hotmail.com,+55 45 5031-6429,Cold Call,,2025-02-13T11:20:06.232068
+LD-DB79ABD8,Nicole Santos,,machadoemilly@gmail.com,94 5029-9549,Paid Social,AD-D7B7B1F2,2023-12-03T03:34:44.846766
+LD-1C6A26D5,Luna Vieira,,luancunha@bol.com.br,67 0785-5850,Organic Search,,2024-03-23T06:43:49.046816
+LD-121FFFE0,Matheus Leão,da Mata,maria-juliadas-neves@bol.com.br,22 0827-1129,Webinar,,2023-10-28T02:42:27.735905
+LD-2CBAA24F,Isabella Cunha,,vicente19@live.com,0800 642 3693,Cold Call,,2024-08-15T12:26:49.606966
+LD-8B67C3DE,Maria Luiza Peixoto,,maria-isis93@hotmail.com,16 3241-0882,Referral,,2025-12-19T01:31:22.857403
+LD-14979C82,Jade Brito,,pastorluiza@bol.com.br,+55 62 3642-4639,Cold Call,,2023-12-16T21:36:24.371141
+LD-CCD6B7FA,Oliver Nogueira,Porto Moura Ltda.,fernandesbenjamin@hotmail.com,18 5154-6541,Cold Call,,2025-03-06T06:51:18.685071
+LD-3E546036,Sr. Lucas Gabriel Teixeira,da Rocha Vieira - EI,eloah02@uol.com.br,45 1484-6217,Cold Call,,2023-12-24T06:04:13.171615
+LD-DC8F8D39,Olívia Garcia,,apollocirino@icloud.com,0300 066 9092,Organic Search,,2024-07-02T15:43:48.816754
+LD-E4D7A868,Oliver Vasconcelos,,sarah24@gmail.com,17 4738-0679,Referral,,2025-05-13T10:50:36.739708
+LD-7E3D4FE8,Srta. Maya Almeida,,henrylima@yahoo.com.br,+55 63 7533-3035,Paid Search,AD-1A646648,2024-12-19T05:54:02.170036
+LD-65F3A17B,Agatha Moura,,da-cunhasarah@bol.com.br,+55 21 1171-5140,Organic Search,,2026-01-14T19:15:10.285726
+LD-C3E62590,Ryan Barbosa,,jose-pedro33@outlook.com.br,+55 79 3546-0369,Paid Social,AD-E37EA4F2,2026-05-28T01:50:28.834905
+LD-F6F013ED,Fernando Santos,Aragão Pereira - ME,esthercassiano@live.com,65 5786-4180,Organic Search,,2024-03-29T11:45:05.827688
+LD-9D73EA35,Maria Luísa das Neves,Freitas,martinsana@uol.com.br,+55 61 1251-7880,Paid Search,AD-A37482A2,2025-11-09T19:33:35.534341
+LD-7CE59D1F,Matteo Lima,,marianunes@hotmail.com,+55 54 5459-6219,Organic Search,,2024-09-15T09:23:18.603548
+LD-9E98EB04,Rhavi da Luz,Montenegro Novaes Ltda.,iduarte@outlook.com.br,86 1720-5025,Organic Search,,2024-02-14T21:46:09.041343
+LD-F15CE286,Ana Beatriz Freitas,Montenegro,upacheco@outlook.com.br,+55 16 3114-8990,Webinar,,2026-01-13T19:52:28.872473
+LD-D75C4099,Luiz Henrique Ferreira,Barbosa S/A,rezendemaria-clara@gmail.com,+55 69 4237-7103,Paid Search,AD-984E108C,2026-09-10T13:03:04.880700
+LD-82F6F9A8,Stephany Camargo,Aparecida,maria-vitoriavieira@yahoo.com.br,94 7642-0200,Webinar,,2023-12-07T10:01:34.808352
+LD-A2285917,Laura Gonçalves,da Cunha,natalia12@yahoo.com.br,87 3114-3671,Organic Search,,2025-07-11T08:55:44.115391
+LD-213D8ABC,Juan Barros,Vargas,ribeiromiguel@uol.com.br,+55 18 1143-3081,Referral,,2024-02-09T07:13:04.167657
+LD-3920DE5D,Srta. Luiza Guerra,,qduarte@gmail.com,+55 48 1426-3121,Cold Call,,2025-07-15T07:32:15.176280
+LD-FE1CCF66,André Santos,Sales,ncaldeira@outlook.com.br,+55 89 1767-9770,Webinar,,2026-01-26T12:33:05.840581
+LD-9E6D83AE,Luara Sampaio,da Mota,leaopedro-miguel@icloud.com,96 4534-4683,Paid Social,AD-E881F4F9,2026-02-13T16:15:11.879559
+LD-8AFB49CF,Sara Sales,Abreu,zleao@uol.com.br,+55 62 2812-7701,Organic Search,,2025-03-22T02:13:38.574601
+LD-F44FB4B9,Marcos Vinicius Marques,Pimenta,yan14@gmail.com,+55 28 7419-7397,Organic Search,,2025-02-15T13:15:19.981855
+LD-2F084FC8,Hellena Rocha,,garciahelena@terra.com.br,15 0364-6218,Paid Search,AD-EDA253DA,2025-02-25T21:59:48.147636
+LD-529E4B79,Raul da Mota,,koliveira@hotmail.com,+55 64 6665-1979,Cold Call,,2024-02-28T04:38:06.688083
+LD-45DE42BC,Dr. Caleb Andrade,,vianayuri@hotmail.com,+55 64 1140-5344,Webinar,,2024-11-05T09:27:31.370250
+LD-956B4DE8,Dr. Bryan da Rosa,,joao-pedropires@hotmail.com,14 0017-7216,Paid Search,AD-6B270ECD,2025-12-24T02:59:56.748925
+LD-DE14CED5,Sr. Vinícius Mendonça,Fernandes Ltda.,vnascimento@yahoo.com.br,+55 55 3538-5817,Cold Call,,2026-02-12T09:27:11.946044
+LD-1FAB0467,Srta. Laura da Cunha,Castro Lopes Ltda.,nogueirapedro@terra.com.br,83 2922-5976,Referral,,2024-08-29T21:55:11.474519
+LD-F6094470,Juliana Carvalho,,eramos@terra.com.br,21 7804-3356,Organic Search,,2026-05-09T16:25:15.627848
+LD-BA4A6067,Rhavi Guerra,Peixoto Nunes S.A.,marquesfernanda@bol.com.br,85 0850-7140,Organic Search,,2026-03-13T22:59:53.513341
+LD-8ECF0280,Arthur Miguel Rios,,imendes@yahoo.com.br,+55 15 9682-7370,Paid Search,AD-59819505,2024-10-24T22:56:46.987236
+LD-5EA20D6A,Dra. Maya Sampaio,da Conceição,pfarias@gmail.com,+55 61 7823-0631,Webinar,,2023-11-24T03:27:39.196749
+LD-7504A9DE,Isabela da Rocha,,yasmin68@terra.com.br,+55 48 2779-5478,Referral,,2025-05-08T12:05:42.673799
+LD-2E8D3223,Ísis Peixoto,,luanamendonca@gmail.com,53 0245-9760,Organic Search,,2025-10-19T10:54:36.290718
+LD-AA004465,Ana Clara Cirino,Pastor,vcunha@uol.com.br,87 7959-6615,Organic Search,,2024-07-01T03:17:46.052625
+LD-BDB023AF,Lucas Gabriel da Paz,,miguel44@uol.com.br,46 8239-8105,Cold Call,,2026-06-20T13:52:16.014246
+LD-EEC9B37A,Srta. Sara Carvalho,Guerra Teixeira - ME,souzabento@yahoo.com.br,93 9725-7962,Webinar,,2025-02-19T06:13:05.825997
+LD-5D375243,Dom Mendes,,ana-livia62@uol.com.br,68 4543-7231,Referral,,2025-04-12T13:40:26.811905
+LD-ED65CD6F,Bento Rios,Lima,cfogaca@outlook.com.br,84 1797-9371,Webinar,,2024-08-21T13:52:44.003834
+LD-D3E9F0F3,Marcos Vinicius Freitas,,trezende@live.com,+55 48 9523-8368,Webinar,,2025-01-12T13:40:33.581907
+LD-653C6137,Sr. Augusto da Cunha,Sales S.A.,dabreu@outlook.com.br,+55 99 0461-6949,Referral,,2026-09-24T19:26:01.775433
+LD-F40972CF,Ryan Araújo,,laura09@hotmail.com,98 7941-9285,Referral,,2025-07-01T10:38:10.833773
+LD-DDCA4065,Allana Montenegro,,caiomendonca@uol.com.br,46 7024-4942,Paid Social,AD-A5E06065,2026-08-17T15:46:02.304236
+LD-CDF914E1,Enzo Cassiano,Ribeiro,daniel40@yahoo.com.br,19 2672-2913,Paid Social,AD-984E108C,2025-06-12T20:08:04.062331
+LD-B7DFAE2A,Lívia Fonseca,Novais e Filhos,otto35@yahoo.com.br,95 8472-9326,Paid Search,AD-893342EA,2024-03-17T05:32:25.504350
+LD-FA1DA467,Marcos Vinicius Rocha,,fernando28@outlook.com.br,49 1763-8381,Referral,,2025-10-16T03:22:08.793153
+LD-C5768AF7,Luana Fernandes,Sousa,breno54@bol.com.br,51 3955-4776,Cold Call,,2026-09-07T15:15:46.277157
+LD-A7C51E70,Bruna da Cunha,,lopesisadora@gmail.com,+55 63 0008-2923,Paid Social,AD-E881F4F9,2023-11-28T19:51:42.449177
+LD-82BFD6F9,Ana Carolina da Cruz,Fernandes,camposdiego@gmail.com,+55 54 1516-3091,Paid Social,AD-EFAF5B39,2026-04-19T16:40:37.224441
+LD-D10B1739,Maria Barros,Guerra,da-costafrancisco@uol.com.br,75 6187-3219,Organic Search,,2026-02-15T02:41:19.271471
+LD-2A595F0D,Pedro Miguel Duarte,Pereira,rhavinogueira@outlook.com.br,13 6443-8600,Webinar,,2025-08-03T12:27:38.039512
+LD-453CB4C2,Srta. Carolina Aragão,Sampaio Ltda.,siqueirayasmin@terra.com.br,38 4117-1666,Paid Search,AD-5FAB57F9,2026-08-07T00:35:59.074628
+LD-D144D8D0,Manuela Garcia,,larissada-paz@uol.com.br,62 3966-4601,Cold Call,,2025-03-30T15:51:20.074290
+LD-876F69EA,Hadassa da Mota,,ncasa-grande@icloud.com,+55 81 7808-0172,Organic Search,,2026-03-27T15:11:14.131224
+LD-FBE39C7D,Enzo Cunha,,otto17@icloud.com,45 2065-2946,Cold Call,,2024-03-30T08:46:52.780771
+LD-78DEC519,Sr. Rael Viana,,theodoro53@hotmail.com,+55 34 8380-8130,Organic Search,,2026-04-09T20:14:54.483591
+LD-76D69749,Lucas Pimenta,Aragão S/A,halmeida@hotmail.com,77 7085-9289,Webinar,,2024-05-14T15:46:41.446907
+LD-84EDEDC6,Raul Fernandes,,sampaiojoao-vitor@hotmail.com,+55 16 7800-3565,Paid Search,AD-1B2A2E4C,2023-11-18T02:09:50.599683
+LD-577A8804,Levi Duarte,Cunha,liam10@yahoo.com.br,+55 45 3043-1058,Webinar,,2024-08-18T13:09:55.196992
+LD-888CAAF8,Maya Pires,Teixeira - ME,emanuella76@bol.com.br,12 6653-2353,Paid Search,AD-A37482A2,2024-12-22T23:26:53.498782
+LD-59FF6FD7,Luiz Otávio Teixeira,Novais,zpastor@outlook.com.br,53 1662-9813,Webinar,,2025-01-18T14:45:47.820455
+LD-700316FF,Alexandre da Luz,da Paz,mariaholiveira@yahoo.com.br,27 0505-1941,Referral,,2026-06-12T18:01:27.974958
+LD-E765E478,Sr. Thomas Camargo,,melissa88@uol.com.br,+55 21 1580-6464,Paid Search,AD-00464353,2024-08-25T01:26:27.315247
+LD-AAF6EDE7,Davi Luiz Pinto,Siqueira Melo S/A,esthergoncalves@uol.com.br,+55 16 2988-6721,Organic Search,,2024-11-07T04:02:24.200549
+LD-852F88A2,Allana Correia,,garcialuana@yahoo.com.br,+55 14 2920-1397,Webinar,,2024-09-06T03:46:42.443484
+LD-3BB53A19,Leonardo da Mota,Fogaça,scaldeira@live.com,+55 24 4522-4537,Referral,,2026-01-14T09:47:25.825736
+LD-6A52C101,Sr. Lorenzo Fernandes,Sales,eloahcasa-grande@yahoo.com.br,93 6201-1393,Organic Search,,2025-05-29T07:09:46.101502
+LD-566CEC81,Allana Nascimento,Teixeira,sofia85@outlook.com.br,67 0054-9117,Paid Social,AD-91297035,2023-11-20T12:03:06.712511
+LD-FB5336B8,Sofia Pacheco,Marques Ribeiro S.A.,da-rosayasmin@uol.com.br,68 1408-2872,Paid Social,AD-92D27CAE,2025-05-08T15:49:58.095007
+LD-E5B10A0A,Melissa Pinto,da Rosa,eduarda74@outlook.com.br,91 2530-1397,Cold Call,,2025-11-16T02:49:13.705236
+LD-17AA1164,Nicolas Oliveira,Farias Souza - ME,raquel49@outlook.com.br,+55 93 9973-0951,Paid Search,AD-893342EA,2026-06-07T02:46:31.459954
+LD-C091BBDE,Alana Pires,,lopesnicolas@icloud.com,82 7319-5199,Referral,,2025-12-01T08:20:15.547793
+LD-07BCB049,Cecilia Alves,Santos,lunnaviana@uol.com.br,+55 42 5788-4560,Paid Social,AD-CD057B08,2024-12-21T09:14:21.732821
+LD-DED45770,Emanuella da Mota,da Costa Peixoto S.A.,qnovais@terra.com.br,64 8022-9443,Paid Social,AD-E37EA4F2,2024-07-11T18:46:29.726358
+LD-1EC910DA,Diogo da Cunha,,borgesvinicius@bol.com.br,+55 15 0819-5791,Webinar,,2024-05-09T15:04:46.034848
+LD-C29CD3A7,Ana Julia Castro,,yasminandrade@gmail.com,+55 85 3501-7000,Paid Search,AD-AC8B8A5A,2026-05-19T15:45:36.335154
+LD-0B68DE95,Allana Pimenta,Novaes,davi-luizcostela@bol.com.br,+55 86 2779-4401,Webinar,,2024-09-01T22:28:07.822792
+LD-3F37C84D,Maitê Dias,da Mota,luara44@hotmail.com,+55 94 6705-8507,Paid Search,AD-59819505,2025-04-05T15:10:23.965986
+LD-6895444B,Ravy Aragão,Jesus Ltda.,pmoura@uol.com.br,+55 86 7194-2140,Paid Social,AD-08B5CEAD,2025-07-23T00:02:43.211067
+LD-AB947A65,Maria Julia da Costa,,sabrina05@gmail.com,+55 35 8186-0679,Paid Search,AD-76E1E09C,2026-04-11T17:06:44.229442
+LD-94AB2699,Ana Luiza Alves,Sales,sguerra@uol.com.br,77 6885-3287,Organic Search,,2024-01-28T02:54:40.604726
+LD-5828BFA1,Paulo Barbosa,,almeidaisaque@yahoo.com.br,+55 96 9208-8845,Cold Call,,2024-08-22T17:33:19.055640
+LD-1E459FDE,Catarina Almeida,,montenegroravi@uol.com.br,47 3141-1470,Referral,,2024-01-02T16:35:46.420463
+LD-48310EF8,Nathan Duarte,Sales,monteiroolivia@yahoo.com.br,+55 42 5127-3426,Referral,,2024-03-15T18:17:41.709487
+LD-F831D0BC,Srta. Maria Vitória Vasconcelos,,vargasravi-lucca@hotmail.com,+55 89 8374-9708,Cold Call,,2025-11-21T09:38:15.603682
+LD-4C126791,Mathias Cunha,,acosta@hotmail.com,+55 87 6898-8104,Referral,,2025-03-09T00:48:54.853104
+LD-F4D25411,Matteo Rocha,,da-costagabrielly@uol.com.br,+55 15 2451-9460,Cold Call,,2025-03-13T02:43:32.789905
+LD-D2C753FC,Stella das Neves,,zcamara@yahoo.com.br,95 5909-9481,Webinar,,2024-09-13T13:40:37.664754
+LD-849B749B,Ana Vitória Siqueira,Alves,manuella87@uol.com.br,+55 91 9680-5621,Webinar,,2024-07-20T10:45:21.335151
+LD-389CBB1B,Theo Jesus,,joana33@gmail.com,+55 12 7634-1029,Organic Search,,2026-01-13T11:05:20.657044
+LD-80A9F218,Dr. Dante Caldeira,,theoferreira@gmail.com,82 3602-9492,Paid Search,AD-0D2E3025,2024-07-30T22:09:08.673873
+LD-D10E452D,Srta. Alexia Carvalho,,oliver93@gmail.com,+55 18 6881-6832,Referral,,2025-08-26T06:45:02.788890
+LD-7079CBF7,Dom Silveira,Macedo,cecilia06@terra.com.br,+55 84 0772-7050,Cold Call,,2023-12-15T19:20:06.918417
+LD-CBCEDFAB,Heitor Aparecida,Fogaça,bernardo35@gmail.com,69 9671-8778,Cold Call,,2024-01-02T04:39:24.665852
+LD-28DAD052,Murilo Gonçalves,Pimenta,freitasester@uol.com.br,88 0859-7265,Paid Search,AD-08B5CEAD,2025-08-04T14:16:22.105507
+LD-786162CB,Dante Pires,Viana S/A,almeidadanilo@live.com,28 8928-6194,Organic Search,,2025-01-11T04:05:16.762475
+LD-24F76FA5,Leonardo Aragão,,henry21@yahoo.com.br,+55 63 7949-6911,Referral,,2024-04-07T18:12:48.355823
+LD-91E80DEC,Maria Fernanda Oliveira,,dmarques@icloud.com,+55 81 1340-2727,Webinar,,2024-04-19T08:37:47.403176
+LD-3F5CAC00,Alexandre Pires,Novaes Moraes - ME,sda-mota@terra.com.br,+55 53 3419-7252,Webinar,,2024-07-08T19:54:55.807147
+LD-422B4F4E,Yago Souza,,tcampos@yahoo.com.br,13 9185-2162,Referral,,2025-10-09T18:04:06.891129
+LD-F0CA5B80,Léo Siqueira,,dcasa-grande@bol.com.br,62 3894-3315,Referral,,2024-07-27T10:17:30.592217
+LD-2287E930,Aurora Albuquerque,Moraes Andrade - EI,barbosamaria-laura@gmail.com,85 1073-6759,Paid Search,AD-60F0E476,2026-01-16T04:18:30.401082
+LD-BECEC619,Srta. Larissa Pacheco,Almeida da Luz S/A,inovaes@bol.com.br,+55 14 2734-5949,Webinar,,2026-08-13T07:18:00.367034
+LD-3467B351,Lucas Gabriel da Rosa,,xporto@terra.com.br,+55 95 0662-9648,Organic Search,,2026-04-25T20:38:10.269294
+LD-8D544F7E,Breno Macedo,,enriconogueira@outlook.com.br,71 6314-4421,Referral,,2023-12-15T12:57:27.506688
+LD-0BDDD833,Dr. Otto Fonseca,,ana-claragomes@icloud.com,95 0456-3701,Referral,,2025-09-13T04:15:01.752885
+LD-A824CB5E,João Miguel Oliveira,Teixeira,vasconcelosmaria-clara@live.com,43 9606-0609,Referral,,2025-09-05T15:06:05.407752
+LD-7645180B,Maria Clara Silveira,,pedro-miguelda-paz@icloud.com,81 2125-1435,Webinar,,2024-11-23T20:05:44.729557
+LD-B98C305E,Nina Sampaio,Vieira,correiaarthur-gabriel@bol.com.br,+55 85 4326-0030,Paid Search,AD-995B2FE4,2024-10-21T23:58:02.380269
+LD-57771082,Ester Peixoto,Monteiro,ryan70@outlook.com.br,+55 98 2632-7546,Organic Search,,2026-01-05T18:01:04.697487
+LD-2852799A,Noah Mendes,Siqueira - EI,pmacedo@terra.com.br,+55 44 7672-7120,Cold Call,,2026-04-26T16:37:14.900023
+LD-7145A803,Olivia Cunha,Campos,xda-luz@icloud.com,18 0619-8451,Referral,,2024-08-26T17:05:37.944352
+LD-AA91D946,Enrico Nunes,Cunha Câmara S.A.,marina66@terra.com.br,+55 79 3896-5826,Organic Search,,2025-03-08T19:35:12.101458
+LD-C68E0B63,Luna Cassiano,Moraes S.A.,guerranatalia@live.com,+55 54 0045-4543,Webinar,,2026-05-31T15:25:50.672302
+LD-D8055C44,Luísa Novaes,Machado,nogueirasamuel@hotmail.com,+55 83 3732-3218,Webinar,,2024-10-19T00:33:21.863338
+LD-4D257D0E,Maria Flor Costela,,ealves@uol.com.br,+55 94 6467-4309,Paid Search,AD-CD057B08,2026-01-30T08:39:02.192225
+LD-446F78A1,Diego Garcia,,isabella37@gmail.com,+55 91 7842-9291,Cold Call,,2023-11-17T19:43:20.080612
+LD-ABAF6F00,Sr. Davi Miguel Rodrigues,Freitas Guerra - EI,ferreiragabriel@outlook.com.br,22 8331-7539,Organic Search,,2025-03-19T17:35:33.895127
+LD-4A4DA53E,Dra. Sarah da Rocha,,isabelly36@bol.com.br,+55 45 5782-4022,Referral,,2024-09-24T07:17:56.278419
+LD-D520FCB1,Dra. Maria Isis Barbosa,,maria-sophia66@gmail.com,+55 51 3166-7252,Cold Call,,2026-01-16T14:45:53.277244
+LD-40F9F145,Caroline Vasconcelos,,pimentalunna@outlook.com.br,+55 19 2852-9704,Webinar,,2025-03-17T11:06:21.238550
+LD-BBF93A12,Sr. Lucas Gabriel Souza,Vieira - ME,rlopes@outlook.com.br,+55 55 2229-6505,Referral,,2024-04-27T07:17:36.460859
+LD-74E2063F,Raquel Duarte,,iramos@yahoo.com.br,42 6730-4845,Referral,,2026-04-04T17:38:56.536036
+LD-C65920B3,Maria Vitória Vargas,Moraes - EI,liam76@yahoo.com.br,+55 86 7501-1955,Cold Call,,2025-01-12T11:40:26.444118
+LD-DCC4D702,Dr. José Pedro Moura,,joao97@gmail.com,+55 16 9020-8026,Referral,,2026-03-05T08:36:33.744566
+LD-FD6364CD,Dr. Breno da Rosa,,jnascimento@uol.com.br,54 2997-1465,Webinar,,2026-01-05T09:45:24.964849
+LD-3BE6C8AC,Breno Moura,,carvalhopedro-miguel@bol.com.br,+55 19 7432-0403,Paid Search,AD-45D26606,2024-03-06T16:15:49.438023
+LD-6D870319,Isabel Nogueira,,lorenzoborges@yahoo.com.br,54 6648-3258,Referral,,2024-07-24T20:36:34.852393
+LD-9FB1C15E,Dante Andrade,Fogaça e Filhos,ycostela@terra.com.br,63 6555-3185,Paid Search,AD-1A646648,2025-10-11T17:00:28.349292
+LD-562E6E88,Calebe Leão,Ferreira,xsilveira@icloud.com,99 2711-7882,Paid Search,AD-68A4B358,2026-03-04T08:26:23.269171
+LD-55F5CFD1,Maria Isis Nunes,,ycamara@uol.com.br,34 1431-4952,Referral,,2025-02-17T18:52:55.997886
+LD-B576E8AE,Emanuella Azevedo,Casa Grande,ester49@bol.com.br,+55 49 3061-2488,Organic Search,,2025-06-05T23:18:27.855990
+LD-C6BB4E23,Laís Cirino,Barros,sarahramos@terra.com.br,+55 95 1281-1290,Referral,,2025-01-07T02:41:17.401943
+LD-8A2AA322,Eloá Almeida,,rezendeleticia@uol.com.br,55 5146-7327,Cold Call,,2025-06-22T01:27:35.393165
+LD-8D10FDF2,Lívia Abreu,,fernandesana-liz@bol.com.br,+55 42 8830-2583,Paid Search,AD-D7B7B1F2,2024-10-07T17:27:08.878446
+LD-116CD1C3,Ester Monteiro,Vargas Rios S/A,rodriguesyuri@yahoo.com.br,+55 51 7829-6075,Paid Search,AD-00464353,2025-05-09T08:20:12.230652
+LD-94624A40,Luna Dias,,laurasampaio@yahoo.com.br,+55 62 2687-8340,Organic Search,,2025-05-13T07:42:23.044744
+LD-1DDE8973,Sr. Heitor Novais,Leão da Mota Ltda.,joao-lucas78@gmail.com,+55 24 3565-2198,Webinar,,2025-06-10T11:29:04.943506
+LD-A30545FC,Mariane Rios,,dpimenta@live.com,+55 73 3188-9458,Referral,,2025-07-18T05:30:56.360617
+LD-AF031654,Dra. Helena Ferreira,,cecilialima@live.com,16 3641-9300,Paid Search,AD-4AC824E6,2024-02-06T03:29:14.444996
+LD-C3943383,Marina Silveira,da Luz,carolinaferreira@terra.com.br,+55 92 0027-5266,Referral,,2024-08-28T00:14:52.026978
+LD-17EFD2D8,Dr. Bruno Lima,,pedro-lucas57@gmail.com,+55 75 2551-4214,Paid Search,AD-45D26606,2024-09-06T14:59:36.401387
+LD-86848F6E,Apollo Freitas,,igor58@icloud.com,55 5814-5111,Organic Search,,2026-06-30T18:09:09.239006
+LD-457EAB7E,Maria Luiza Jesus,Macedo,ana-lauracamargo@uol.com.br,12 1341-9943,Referral,,2025-04-01T20:20:35.194864
+LD-AD57BE33,Fernando Campos,,ana-juliamonteiro@hotmail.com,47 0750-0674,Paid Social,AD-13735D4B,2025-03-01T01:19:09.793887
+LD-129A92B6,Sr. Enzo Mendonça,Silva da Cruz - ME,xmelo@gmail.com,87 9339-5709,Webinar,,2026-02-19T12:31:37.612617
+LD-48BF2645,Sr. Thomas Andrade,,nsales@bol.com.br,+55 18 8599-5835,Cold Call,,2024-04-23T09:59:38.405308
+LD-DD96166B,Fernando Camargo,Cirino Carvalho - EI,maria-luiza35@outlook.com.br,77 2917-7984,Cold Call,,2026-08-17T04:02:52.800004
+LD-5861D909,Ayla Cavalcante,,nogueiramariane@terra.com.br,+55 83 9322-0701,Cold Call,,2024-06-17T16:54:49.090490
+LD-A1989831,Rodrigo da Cruz,,hellenaazevedo@terra.com.br,+55 86 7608-3512,Webinar,,2024-11-22T03:59:08.489599
+LD-BF61E839,Ana Luiza Melo,,joao-lucas38@yahoo.com.br,+55 21 2120-9270,Referral,,2025-03-28T20:09:05.416108
+LD-351DDDE0,Maria Clara Fonseca,da Mota,luiza12@icloud.com,27 3160-1299,Organic Search,,2026-09-10T09:55:51.964278
+LD-5B49A809,Thomas Farias,,benjamimsa@outlook.com.br,37 9705-5309,Paid Search,AD-91297035,2024-09-29T16:44:02.558701
+LD-140E382E,Bruno Leão,Cunha da Rocha - EI,ana-lizpeixoto@yahoo.com.br,+55 21 4942-3309,Organic Search,,2024-11-19T12:42:52.011563
+LD-22A84605,Srta. Sara Sales,Moraes,allanaandrade@terra.com.br,86 9704-2556,Referral,,2025-12-05T18:47:47.350127
+LD-5EBEDF8F,Ian Pastor,,davi-lucascorreia@gmail.com,69 4378-2222,Organic Search,,2024-06-02T05:25:35.453505
+LD-C75EA4C3,Sophia Rios,,ycastro@uol.com.br,+55 11 1240-4580,Paid Search,AD-76E1E09C,2023-10-19T01:42:28.120178
+LD-6CAA453B,Allana das Neves,Cavalcante,cavalcantikevin@gmail.com,+55 48 3404-4935,Organic Search,,2024-03-12T15:07:08.592182
+LD-50623A78,João Miguel da Paz,,zoe43@outlook.com.br,+55 27 7920-6607,Cold Call,,2024-02-05T11:51:02.453402
+LD-041AC769,Brayan Barbosa,Abreu Gomes - EI,ayla22@icloud.com,53 2747-0246,Webinar,,2026-01-30T22:00:28.274089
+LD-9B3D5973,Luara Novaes,,pachecobryan@live.com,+55 12 7107-6043,Organic Search,,2025-08-29T14:28:54.693617
+LD-689539C6,Evelyn Sá,,qcavalcante@live.com,+55 27 7052-1807,Organic Search,,2023-11-18T06:10:12.845863
+LD-E08D8439,Rebeca Vargas,,gaelandrade@hotmail.com,+55 79 3494-9435,Webinar,,2026-06-20T13:13:29.903984
+LD-B29D0D68,Valentina Lima,,luiz-gustavopereira@outlook.com.br,21 3297-5011,Referral,,2025-03-04T16:38:32.415013
+LD-D0A01B96,Maitê Pastor,Leão Albuquerque Ltda.,aalbuquerque@icloud.com,+55 98 4405-7972,Organic Search,,2024-01-28T10:49:24.560262
+LD-1EFF2250,Beatriz Almeida,,pietrabrito@outlook.com.br,+55 54 0097-0126,Paid Search,AD-EDA253DA,2024-03-13T19:07:21.137705
+LD-4D7FE197,Augusto Souza,da Mata Caldeira e Filhos,mmoreira@gmail.com,51 9590-2411,Webinar,,2024-02-02T11:40:23.014586
+LD-E599EB1A,João Vitor da Costa,,stella12@bol.com.br,0500 797 0055,Paid Social,AD-C32953C3,2024-03-20T21:38:37.020598
+LD-E65257BE,Emanuel Souza,,apollo54@uol.com.br,98 0826-3870,Organic Search,,2023-11-06T02:59:13.040478
+LD-DB1CBD76,Srta. Ana Cecília Machado,,vieiraravy@outlook.com.br,0900 515 7378,Paid Search,AD-CB6E7A3D,2026-02-02T06:45:05.065893
+LD-C42D0D67,Laís Rios,,portobenjamim@live.com,+55 45 2640-6323,Referral,,2026-04-27T11:16:28.024560
+LD-BA691E8F,Arthur Miguel Moraes,,monteirobryan@live.com,79 7801-4270,Webinar,,2024-07-06T08:22:35.577253
+LD-779C5A77,Bárbara Teixeira,Oliveira - EI,ramoscaroline@live.com,+55 94 8455-6225,Paid Social,AD-45D26606,2025-01-01T18:04:07.640151
+LD-2FA4A77C,Joana Pinto,Rios S.A.,ayla33@hotmail.com,67 4343-8200,Cold Call,,2026-04-04T11:14:30.868857
+LD-C5BBEBFD,João Guilherme Lopes,,paragao@yahoo.com.br,+55 55 2206-5762,Paid Social,AD-3912AE05,2025-02-07T01:43:11.071454
+LD-4A9FC7E3,Sr. João Miguel Sá,Montenegro,milena54@hotmail.com,45 2891-0946,Paid Social,AD-A5E06065,2025-11-23T11:21:23.893891
+LD-6CAB4D8C,Pedro Moura,,josue94@live.com,61 9786-0836,Referral,,2024-12-18T01:43:50.242030
+LD-4A2E1643,Luara Ferreira,Viana Duarte - EI,viniciusda-conceicao@yahoo.com.br,19 2327-6942,Paid Social,AD-6798B356,2024-07-13T00:56:03.639424
+LD-C0E3D71B,Anna Liz Novais,Borges,luisaduarte@icloud.com,21 6979-1948,Paid Search,AD-B4337A63,2025-09-02T15:07:46.880720
+LD-B28D7E71,Stella Leão,Aparecida,bda-costa@icloud.com,46 6967-7441,Cold Call,,2026-09-22T05:00:30.853863
+LD-D30BDBB7,Danilo Casa Grande,,montenegromaria-flor@icloud.com,13 1374-7321,Paid Search,AD-3912AE05,2026-08-09T19:36:13.276694
+LD-5DA621C1,Rafael Moura,,ana-claraaparecida@bol.com.br,+55 93 5013-2426,Paid Social,AD-59819505,2024-10-12T15:58:37.265837
+LD-6A41114E,Thiago Lopes,,diasmaria-laura@yahoo.com.br,85 4626-4402,Organic Search,,2024-09-03T05:39:59.403147
+LD-E6162D28,Vitor Hugo Costela,Cunha Silveira - EI,ravi-luccasousa@icloud.com,61 9415-4161,Paid Search,AD-BA91E7C0,2025-03-27T05:30:23.738828
+LD-69C8A30F,Sara Macedo,Rezende Silveira S.A.,lopessophia@outlook.com.br,73 8597-7090,Cold Call,,2024-02-08T04:50:44.642340
+LD-DC886C1F,Ana Laura da Rosa,,domvieira@gmail.com,0800 482 1365,Webinar,,2026-08-11T12:33:15.146438
+LD-B9E880D9,Rebeca Santos,,ana-vitoria51@terra.com.br,75 8574-4350,Paid Social,AD-BA91E7C0,2024-05-27T13:33:33.643807
+LD-2C569E04,Matheus Araújo,Costa,britomaria-fernanda@terra.com.br,12 0527-8564,Organic Search,,2026-04-06T12:23:24.341909
+LD-2895B94D,Srta. Maria Helena Abreu,,juliana43@outlook.com.br,94 3457-3367,Referral,,2024-03-24T14:05:09.659795
+LD-25B968FC,Julia Sá,,melissa45@outlook.com.br,53 9890-3635,Webinar,,2026-08-30T11:19:50.304482
+LD-CAAD9482,Marcos Vinicius Costela,,rnovaes@uol.com.br,+55 94 7724-6051,Referral,,2026-06-11T19:50:18.275593
+LD-4D8DD008,Gustavo Carvalho,Santos e Filhos,joao-guilhermesousa@terra.com.br,13 4421-8142,Referral,,2025-08-04T15:02:06.949094
+LD-98305F69,Leonardo Gonçalves,,nicole75@terra.com.br,96 3344-0373,Referral,,2025-05-08T14:36:38.071819
+LD-EC85B18F,Diego Alves,,diego82@hotmail.com,+55 37 9795-1247,Paid Social,AD-AC8B8A5A,2026-10-11T10:21:18.788153
+LD-1F232491,Vitor Hugo Oliveira,,josue48@bol.com.br,85 9937-9939,Organic Search,,2026-07-29T02:30:17.748528
+LD-9B6D7DA7,Sara Lima,Leão da Luz e Filhos,renanda-luz@icloud.com,92 4884-6325,Paid Social,AD-2D27579A,2025-12-08T14:08:14.038098
+LD-C7CD143E,Isaque Sousa,,caua06@live.com,53 6713-0035,Cold Call,,2024-06-19T05:47:46.436581
+LD-A86E4184,Juan Fogaça,Alves,steixeira@bol.com.br,33 7302-5326,Cold Call,,2026-08-03T01:59:52.421619
+LD-594B65DD,João Lucas da Paz,,bellamarques@terra.com.br,32 3013-4894,Webinar,,2024-09-12T15:09:07.081419
+LD-840785A0,Isadora Vargas,,mourasophia@live.com,+55 19 5791-8359,Organic Search,,2026-05-29T18:02:52.749311
+LD-0CD5DDDD,Arthur Miguel Fonseca,,raquel52@outlook.com.br,+55 64 8372-5158,Paid Search,AD-558F8A71,2026-01-16T19:58:39.890337
+LD-6AAE2903,Marcos Vinicius Pires,,sofia03@yahoo.com.br,81 8891-1566,Organic Search,,2024-07-09T09:09:29.005482
+LD-AB339115,Maysa Cassiano,,albuquerqueeloa@terra.com.br,+55 82 8338-3957,Organic Search,,2025-06-27T15:27:56.772465
+LD-9E4DD2B3,Dra. Maria Julia Sampaio,Melo,martinsjoaquim@terra.com.br,75 0096-0404,Referral,,2025-10-19T11:47:41.745874
+LD-A95A5B1C,Francisco Pacheco,Cardoso,ravyaraujo@bol.com.br,+55 79 6009-1701,Webinar,,2026-08-21T07:35:36.245252
+LD-BE89B1F8,Asafe Porto,,beatrizbrito@icloud.com,+55 37 2932-5523,Paid Search,AD-D089F653,2023-11-03T09:37:14.859245
+LD-71F7DF65,Diego Siqueira,,gustavo30@gmail.com,89 9715-7801,Referral,,2024-02-07T18:46:04.229287
+LD-E015AA8C,Nicole das Neves,Nascimento,heitorda-mata@yahoo.com.br,+55 55 7098-2845,Webinar,,2025-09-24T10:17:47.903934
+LD-35E76E60,Vinicius Câmara,Castro,bcardoso@uol.com.br,88 8703-8713,Webinar,,2025-10-27T19:35:51.521074
+LD-1F093490,Bruna Gomes,Macedo,luiz-fernandopacheco@live.com,+55 47 7210-9576,Cold Call,,2025-08-15T22:18:30.330971
+LD-88159DBB,Marina Pacheco,,camila27@live.com,+55 67 0725-0787,Webinar,,2024-08-19T11:24:37.969809
+LD-695A5BA9,Srta. Jade Marques,Lima - EI,novaesana-beatriz@live.com,+55 31 5927-2062,Paid Search,AD-59819505,2025-02-22T17:40:23.759451
+LD-9D9564B7,Bernardo Souza,,vabreu@yahoo.com.br,+55 88 5507-5082,Referral,,2026-06-23T23:31:29.249201
+LD-529597DD,Ana Sophia Barros,,ralves@bol.com.br,+55 61 5936-5201,Organic Search,,2025-09-15T15:36:07.651242
+LD-F5343DF0,Letícia Borges,Melo Farias - ME,theo71@gmail.com,22 7119-8079,Organic Search,,2025-06-05T07:52:51.583393
+LD-2F60CCD2,Gael Henrique Sá,,laurateixeira@hotmail.com,+55 27 3608-2371,Paid Search,AD-B3459EA7,2024-04-07T04:07:47.214938
+LD-069C89D3,Bryan Vargas,,novaesalana@icloud.com,+55 19 5878-2777,Organic Search,,2023-11-29T12:06:27.470882
+LD-8569F343,Leandro Correia,Aragão da Rosa - EI,maria98@uol.com.br,64 9854-6451,Webinar,,2025-04-10T09:47:59.621832
+LD-12B810E1,Ester Rodrigues,,alexia31@icloud.com,32 6046-9542,Paid Search,AD-91297035,2024-04-13T02:58:58.878985
+LD-4C38B48A,Melissa Pinto,Oliveira,otavio03@hotmail.com,15 2843-0841,Webinar,,2023-11-27T23:18:30.613394
+LD-29A65FB7,João Porto,,samuel03@hotmail.com,+55 24 6760-6882,Organic Search,,2025-01-03T10:38:25.301382
+LD-14623B86,Maria Isis Leão,Martins Peixoto S.A.,ealbuquerque@outlook.com.br,37 0764-7227,Paid Search,AD-13735D4B,2025-12-16T01:10:25.506526
+LD-5987B068,Ana Júlia Carvalho,,luiz-henrique50@terra.com.br,+55 37 8527-4025,Webinar,,2025-09-26T04:26:47.338798
+LD-C3DFD47D,Nathan Nascimento,,bruna75@icloud.com,+55 16 2500-2420,Paid Social,AD-FA2397C3,2024-01-30T17:40:15.483032
+LD-B0CEE560,Davi Lucca Porto,Silva,yasmin06@icloud.com,84 0893-2041,Organic Search,,2026-01-30T02:22:05.013885
+LD-B91956F4,Davi Miguel Costela,,maria-claracirino@live.com,66 0850-0126,Referral,,2025-04-01T16:45:46.344953
+LD-C148CB6A,Rodrigo Peixoto,Garcia Monteiro Ltda.,isislima@icloud.com,+55 21 5854-3822,Paid Social,AD-EDA253DA,2025-04-08T04:53:57.217072
+LD-DD83DA42,Gustavo Andrade,,ana-carolina40@uol.com.br,86 4066-9008,Paid Social,AD-758ADADF,2024-12-24T14:47:50.827608
+LD-1CAD9C23,Otto Barros,,yuripires@bol.com.br,+55 34 7764-3309,Cold Call,,2025-04-26T20:54:05.233538
+LD-64109F78,Srta. Hellena Casa Grande,,gpacheco@icloud.com,15 6765-8045,Webinar,,2024-04-13T15:17:22.181689
+LD-80F918F8,Clara Silva,,zazevedo@hotmail.com,+55 88 1216-7855,Webinar,,2024-10-31T14:01:59.403815
+LD-40514B84,Pedro Vargas,Vasconcelos e Filhos,acardoso@yahoo.com.br,15 9863-1793,Paid Search,AD-B4337A63,2024-11-19T12:54:17.483511
+LD-8123CEB4,Ana Clara Monteiro,Montenegro,hdas-neves@terra.com.br,33 5771-7750,Cold Call,,2025-02-25T10:44:35.651577
+LD-161F03CB,Marcela Lima,,dalbuquerque@gmail.com,+55 83 7307-1813,Organic Search,,2025-11-23T04:57:42.420950
+LD-C1B1759A,Apollo Carvalho,,davigoncalves@gmail.com,+55 77 6600-6883,Cold Call,,2024-11-06T13:13:51.569422
+LD-211DB3B5,Bella Barbosa,Ramos Macedo - EI,mateus98@bol.com.br,66 3530-1101,Organic Search,,2026-07-23T07:32:49.704944
+LD-5E373E5A,Manuela Cirino,Cassiano - EI,heloisa92@icloud.com,81 8358-0603,Webinar,,2026-09-02T05:19:01.821220
+LD-C5260A22,José Pedro Fonseca,,benjamimteixeira@icloud.com,37 6785-2388,Paid Social,AD-45D26606,2025-12-20T23:23:32.766749
+LD-08A3EF33,Dra. Maria Julia Macedo,,danielaparecida@terra.com.br,+55 93 0070-1543,Referral,,2023-12-27T20:41:44.536241
+LD-E7A86996,Emanuel Novaes,,marcelofonseca@hotmail.com,+55 75 2859-8212,Cold Call,,2023-11-12T19:00:06.997866
+LD-5D798EAC,Sra. Maria Clara da Costa,,heloisaferreira@hotmail.com,35 5901-7170,Organic Search,,2025-07-05T10:00:16.847053
+LD-080CC213,Theo Farias,,sara69@gmail.com,+55 63 0564-2347,Referral,,2024-12-27T16:59:21.391357
+LD-21D7AEA6,Fernanda Albuquerque,Freitas Almeida - ME,luizamachado@uol.com.br,+55 61 8988-6286,Referral,,2026-07-08T18:03:13.670916
+LD-95829361,Fernando Pacheco,,rodriguessamuel@uol.com.br,89 2752-0421,Cold Call,,2026-01-13T09:28:37.581037
+LD-DC25D7D8,Melina Cunha,Vargas,esa@icloud.com,17 2102-6118,Referral,,2024-12-29T09:00:57.712310
+LD-9071852F,Antonella Vasconcelos,,helenabrito@live.com,89 5517-9625,Webinar,,2025-06-28T13:19:38.978942
+LD-5EF0C76F,Rhavi Aragão,Monteiro,nicolas21@terra.com.br,14 3978-2380,Organic Search,,2026-06-02T06:33:02.214526
+LD-51495509,Vitória Jesus,Machado,bernardo27@bol.com.br,+55 19 8752-8157,Paid Social,AD-E37EA4F2,2026-05-18T04:30:08.636484
+LD-62F94E13,Maria Marques,Mendonça - EI,silvamilena@hotmail.com,22 1321-3602,Cold Call,,2024-03-29T16:48:38.894828
+LD-2FBE884F,Ana Júlia Nogueira,das Neves,maria-lizalmeida@uol.com.br,91 5729-8243,Webinar,,2026-04-08T04:49:54.238298
+LD-C5494B9D,Ana Beatriz Cunha,Abreu,ana-vitoria26@live.com,+55 81 7083-1167,Paid Social,AD-5FAB57F9,2024-05-23T11:41:33.592692
+LD-3A17EB77,Lucca Santos,,silveiranatalia@terra.com.br,32 4008-9936,Paid Search,AD-76E1E09C,2026-09-07T01:35:50.599237
+LD-E99CBE5F,Alana da Mota,Aparecida,diegoduarte@hotmail.com,+55 16 8056-9332,Paid Search,AD-5FAB57F9,2025-05-14T16:56:08.303189
+LD-B7A7447E,Vitor Hugo Sales,Sá,theodoro61@uol.com.br,+55 73 1557-5665,Cold Call,,2023-11-03T16:48:47.923336
+LD-E030B6E7,Maria Luiza Pacheco,da Mota Pacheco S.A.,alexia32@terra.com.br,74 2105-6768,Paid Search,AD-EDA253DA,2025-05-07T23:44:40.808497
+LD-7A4287CE,Samuel Gomes,,laura85@terra.com.br,84 3844-6039,Paid Search,AD-B3459EA7,2025-11-18T18:49:18.991117
+LD-407954D4,Maria Sophia da Conceição,,nsampaio@yahoo.com.br,87 9198-2630,Cold Call,,2025-12-20T10:31:15.867160
+LD-9D6101DC,Aylla Cavalcanti,Machado,maria-juliasampaio@bol.com.br,+55 14 2702-2346,Cold Call,,2025-01-13T17:17:38.846243
+LD-3C446AE0,Eduarda Santos,,thiagoda-mata@yahoo.com.br,28 1592-9452,Organic Search,,2026-03-24T01:30:55.392162
+LD-53CAB8E3,Yago Rezende,,mendoncajose-pedro@terra.com.br,44 4398-8149,Cold Call,,2026-02-07T09:04:33.541800
+LD-25441971,Caleb Pereira,Abreu,novaisgabriel@yahoo.com.br,63 5270-7972,Paid Search,AD-558F8A71,2026-06-13T10:13:50.110832
+LD-8FA5AA59,Srta. Pietra Teixeira,,fsiqueira@gmail.com,+55 41 8664-5763,Cold Call,,2026-03-05T16:41:14.675813
+LD-5B67AD2C,José Vargas,,caio19@yahoo.com.br,38 1237-0891,Paid Search,AD-10B45279,2024-07-08T07:32:14.997226
+LD-1384F5B2,Rebeca Vieira,,anthony72@hotmail.com,+55 63 1823-1720,Paid Social,AD-EFAF5B39,2026-06-25T19:50:27.228827
+LD-1C073F69,Gabriel Costela,Melo,costelathiago@gmail.com,+55 31 3318-1712,Referral,,2026-08-05T18:21:26.867043
+LD-129D69CC,Stella Moraes,,davi-miguelmoraes@gmail.com,+55 54 2947-5550,Cold Call,,2026-10-04T14:58:36.234383
+LD-AB2A937C,Dr. Luiz Fernando Farias,,boliveira@uol.com.br,+55 81 8613-0426,Referral,,2026-07-07T00:27:49.083934
+LD-256CC665,Alice da Mata,Cirino,asafe79@bol.com.br,17 9573-2668,Referral,,2025-11-04T13:59:53.008891
+LD-EC5A5AA7,Caleb Viana,,yasminfarias@uol.com.br,63 5291-9577,Webinar,,2024-02-24T19:20:51.737714
+LD-764A048D,Srta. Bárbara Ferreira,Moreira Ltda.,mourabernardo@gmail.com,+55 61 8697-3605,Webinar,,2025-01-24T18:41:20.754780
+LD-50E0C932,Pedro Miguel Pimenta,Araújo - ME,ana-clara64@terra.com.br,12 5615-9961,Paid Search,AD-5F1244BD,2024-12-31T17:18:46.396322
+LD-B978339C,Heloisa Pastor,,yasmin85@hotmail.com,+55 11 2321-4502,Organic Search,,2023-10-23T20:28:34.848897
+LD-AB3CA916,Srta. Anna Liz Castro,Monteiro S.A.,luna52@terra.com.br,22 6342-1755,Paid Search,AD-EFAF5B39,2024-02-29T15:32:37.066815
+LD-88D5DE91,Caio Jesus,,pimentaana-laura@live.com,+55 71 8275-2119,Cold Call,,2025-01-12T02:12:46.680198
+LD-52B1EB01,Carolina Barros,Lopes,vianagael-henrique@terra.com.br,28 6994-5211,Referral,,2026-02-17T00:33:49.676478
+LD-18A0F7E7,João Miguel Costa,,upires@uol.com.br,+55 47 4547-6403,Cold Call,,2024-05-14T13:29:12.092097
+LD-E725AB61,Cecília Cavalcanti,,wcunha@gmail.com,71 3086-8209,Referral,,2024-07-15T05:30:27.127970
+LD-649517BD,Ana Júlia Cirino,,acaldeira@uol.com.br,+55 93 8627-7994,Cold Call,,2025-11-26T16:09:30.124200
+LD-1DE37D2E,Brayan Novaes,,asafe42@outlook.com.br,+55 88 7525-0205,Organic Search,,2026-03-05T21:56:14.181766
+LD-5F8CD754,Lorena Nunes,,maria-luisa29@uol.com.br,+55 38 5834-0040,Paid Social,AD-68A4B358,2025-04-29T07:24:48.637567
+LD-8A67C671,Dr. Apollo Novais,,anthony-gabrielmachado@yahoo.com.br,+55 11 7118-0842,Organic Search,,2025-12-22T10:44:38.652440
+LD-46422E5E,Antonella Garcia,,lopesluiz-fernando@gmail.com,48 8880-1666,Cold Call,,2025-03-02T09:58:44.900303
+LD-5D1BA23F,Ana Cecília Campos,,rezendeisaque@uol.com.br,51 2796-4184,Paid Social,AD-76E1E09C,2025-01-30T22:57:12.632151
+LD-5604B50C,Dra. Isabella Dias,Pires,benicioaraujo@terra.com.br,32 5177-3361,Paid Search,AD-68A4B358,2024-10-05T03:55:07.452936
+LD-1E1F8A09,Gael Henrique Aragão,,gabriellylopes@bol.com.br,+55 94 4761-8483,Paid Search,AD-5AA666C7,2025-07-18T11:44:51.334663
+LD-CDB11893,Heloísa da Costa,,marcos-vinicius52@outlook.com.br,12 0473-1319,Referral,,2023-12-31T20:03:43.645760
+LD-0DECE836,Mariah Sampaio,Moraes,cardosopedro@icloud.com,12 3954-7301,Webinar,,2025-11-21T10:14:01.628708
+LD-DD5C0E0B,Yago Casa Grande,,bryan79@live.com,+55 89 3955-9734,Paid Social,AD-A37482A2,2024-07-22T20:37:38.859807
+LD-57541A13,Bento Carvalho,Araújo Guerra S/A,maria-clarada-costa@uol.com.br,+55 62 9462-9988,Referral,,2025-02-20T08:51:03.929047
+LD-F67433E4,Davi Lucas da Rosa,Câmara,pedro94@live.com,27 1593-1927,Referral,,2024-11-24T06:51:16.886957
+LD-DA3474A9,Isis Alves,,beniciocasa-grande@gmail.com,+55 82 3030-5836,Webinar,,2026-02-28T20:00:29.884017
+LD-87A02725,Sr. Caleb Ferreira,,julia07@live.com,38 0752-4918,Referral,,2025-04-16T21:25:03.315947
+LD-B10B4EF2,Heloisa da Costa,Alves,kamillycavalcanti@yahoo.com.br,+55 74 3138-1745,Organic Search,,2024-08-22T16:30:33.796265
+LD-05948129,Yuri Camargo,Costela,ester97@hotmail.com,65 6868-6697,Paid Search,AD-E12D7187,2023-11-20T01:24:00.841559
+LD-7345B077,Davi da Luz,,bentoribeiro@outlook.com.br,+55 94 2473-7586,Organic Search,,2023-11-15T06:27:31.052584
+LD-B91E6C80,Agatha Andrade,Rios,souzatheo@outlook.com.br,98 5958-5931,Webinar,,2025-08-01T23:07:34.191311
+LD-59D2A6C5,Olívia Ferreira,,britovalentim@icloud.com,+55 61 1269-3362,Webinar,,2026-08-14T22:00:03.456004
+LD-2E7494E2,Clara Ribeiro,da Costa Pinto S/A,fonsecamaysa@uol.com.br,+55 16 5629-2041,Organic Search,,2024-05-09T19:46:33.428220
+LD-0B37BDDD,Levi Porto,Barbosa Rios S.A.,roliveira@hotmail.com,+55 13 0619-2114,Paid Search,AD-E3DDCCDB,2026-01-08T14:57:20.407123
+LD-44A95BBA,Fernando Fogaça,,camposbruna@outlook.com.br,18 4807-8616,Paid Social,AD-76E1E09C,2025-06-17T03:10:39.663747
+LD-446850C7,Matteo Machado,Garcia Ltda.,diasana-carolina@hotmail.com,+55 38 6715-6973,Webinar,,2025-11-23T20:58:59.827522
+LD-8924761C,Ester Fonseca,,maitesouza@uol.com.br,+55 37 6756-6187,Cold Call,,2026-07-28T17:51:54.507367
+LD-5B71C9F5,Gustavo Henrique da Conceição,,wcaldeira@uol.com.br,+55 69 5345-7582,Paid Social,AD-CB6E7A3D,2024-02-07T16:46:00.896553
+LD-838216A6,Dra. Sophia Pimenta,da Costa,vitoriaviana@live.com,+55 83 1888-0612,Organic Search,,2024-07-22T05:40:28.673867
+LD-228795FB,Sra. Eloah Sampaio,Teixeira Camargo - ME,pguerra@hotmail.com,91 1977-2759,Cold Call,,2025-05-22T01:24:44.241906
+LD-5DD2A1C1,Sophie Borges,,xaparecida@bol.com.br,0300 313 7778,Paid Social,AD-4AC824E6,2023-10-27T02:23:26.148865
+LD-15609EF8,Enzo Gabriel Barbosa,,luanaleao@bol.com.br,+55 95 4808-7047,Referral,,2024-04-17T04:50:22.442100
+LD-B793D1F1,Maria Clara Ramos,Costa Vargas Ltda.,jandrade@terra.com.br,+55 71 2875-2269,Webinar,,2025-03-21T07:41:03.239715
+LD-EE7DCEF3,Sra. Lara Ribeiro,,kamillyda-cruz@uol.com.br,22 1259-2577,Webinar,,2025-12-13T14:25:26.911299
+LD-E65F4407,Cauê Pires,Melo Borges S/A,nuneshenry@yahoo.com.br,+55 87 9941-4665,Cold Call,,2026-09-19T04:40:03.202815
+LD-492A0F62,Dr. Pedro Miguel Moreira,,emanuelda-mota@uol.com.br,49 7540-0063,Paid Social,AD-E881F4F9,2024-02-25T01:06:28.578539
+LD-B1016188,Sr. Arthur Gabriel Sá,,mirellamelo@terra.com.br,+55 73 4807-4911,Paid Social,AD-B3459EA7,2024-12-15T00:19:05.216751
+LD-3F9302B2,Emanuelly da Rosa,,sasarah@hotmail.com,81 6797-3613,Organic Search,,2025-02-25T01:47:17.830108
+LD-DE449AB0,João Lucas da Mata,Carvalho,wmartins@yahoo.com.br,+55 88 1588-8918,Cold Call,,2024-04-13T18:03:17.259342
+LD-A2AF5008,Henry Gabriel Farias,,qnascimento@bol.com.br,71 2976-4793,Paid Social,AD-91297035,2024-06-09T03:49:46.369646
+LD-B5BB834E,Amanda Brito,,da-costaigor@uol.com.br,+55 48 7103-6473,Organic Search,,2024-12-13T02:29:42.093471
+LD-5A9CE97E,Pedro Vasconcelos,Camargo Gomes S/A,freitasagatha@terra.com.br,+55 94 8628-5972,Webinar,,2024-06-07T12:51:36.238603
+LD-BB0CCAC2,Alexandre Gonçalves,Barros Dias S/A,heitorfonseca@bol.com.br,+55 65 3685-2568,Paid Search,AD-E881F4F9,2026-01-12T16:52:13.288468
+LD-9A4068D8,João Novaes,Sá,mathiasdias@icloud.com,92 4904-3445,Organic Search,,2025-02-26T20:51:31.691329
+LD-5CBD4570,Isabelly Rodrigues,,camargonicole@outlook.com.br,+55 13 8420-8010,Organic Search,,2025-10-28T19:37:20.650663
+LD-04C52DA5,Antonella Nascimento,,luccaalves@hotmail.com,+55 92 3537-6565,Referral,,2025-03-15T11:49:50.772934
+LD-26A44DF1,Kevin Peixoto,Mendonça Garcia - EI,luna31@hotmail.com,+55 47 7538-4544,Paid Social,AD-CD057B08,2023-11-13T17:36:45.369465
+LD-803A2BBF,Otto Camargo,,oliveiraana@gmail.com,14 0467-7695,Organic Search,,2026-04-22T13:47:11.277280
+LD-A2477982,Sra. Jade Carvalho,,lcosta@yahoo.com.br,46 4209-5726,Paid Search,AD-CB6E7A3D,2026-01-29T10:13:31.437683
+LD-EC5553DA,Diogo Machado,,laragomes@icloud.com,+55 74 0087-1667,Referral,,2025-12-28T16:19:41.050394
+LD-A3D805F4,Sr. Bernardo Mendonça,Freitas S.A.,saleslivia@uol.com.br,+55 41 5592-1974,Webinar,,2025-01-14T07:52:55.903069
+LD-8041BFFD,Heloisa Cassiano,,da-rochaasafe@hotmail.com,63 5070-7351,Webinar,,2024-09-02T07:59:33.395617
+LD-50937799,Sra. Lavínia Campos,,da-luzjoao-vitor@bol.com.br,+55 66 1280-4980,Organic Search,,2024-08-31T22:29:22.391635
+LD-A1B2F6E3,Laís Castro,Monteiro,maria-clara19@hotmail.com,28 5122-7031,Paid Search,AD-59819505,2023-11-20T06:25:40.895251
+LD-50C95FD9,Ana Laura Borges,da Costa e Filhos,emanuelly94@live.com,+55 34 5784-0804,Webinar,,2025-07-24T11:05:30.070033
+LD-212A15DC,Srta. Ana Cecília Moraes,,alexia49@outlook.com.br,+55 55 5667-2732,Webinar,,2024-12-20T06:06:41.309857
+LD-2F7E9D26,Sr. Isaque Lopes,,mirella27@outlook.com.br,+55 37 1814-3772,Organic Search,,2025-07-06T04:45:46.629805
+LD-7FCDE89A,Esther Correia,,abreumaria-laura@hotmail.com,+55 32 4665-7123,Organic Search,,2023-12-18T15:48:37.957836
+LD-37E8C4D0,Maria Julia da Costa,,leticiamarques@uol.com.br,+55 31 0714-3914,Webinar,,2025-01-05T09:23:47.718322
+LD-C3512580,Paulo Marques,Viana,yjesus@hotmail.com,+55 44 3883-4564,Webinar,,2026-09-02T04:04:27.462408
+LD-B0A28F06,Alexia Viana,Cunha,umacedo@uol.com.br,32 0964-2188,Referral,,2026-05-04T11:01:02.881869
+LD-EC952EA5,João Abreu,da Mota,kamillysiqueira@outlook.com.br,63 3250-2913,Organic Search,,2025-04-09T06:06:54.968444
+LD-10A4C5AA,Ana Clara Rezende,,gabriel97@outlook.com.br,46 2757-2535,Webinar,,2026-06-29T02:50:30.621379
+LD-35503FE0,Ravi Lucca Aparecida,Moreira,paulo59@live.com,24 5606-6025,Paid Social,AD-FA2397C3,2023-10-31T11:54:55.819872
+LD-4DA6ADE1,Caio Câmara,Casa Grande,rezendedante@uol.com.br,71 8772-9599,Paid Social,AD-3912AE05,2026-05-02T19:08:39.720298
+LD-E70D6595,Vitor Nascimento,Gomes - ME,ecorreia@icloud.com,19 8937-0566,Organic Search,,2026-10-10T10:36:21.876902
+LD-A915BC0D,Maria Luiza Barros,,henryrios@gmail.com,+55 34 7183-3917,Paid Social,AD-BA91E7C0,2025-05-20T20:52:31.626708
+LD-073F9883,Caio Moreira,,ravypacheco@outlook.com.br,+55 21 9672-1713,Webinar,,2024-12-01T21:02:17.549310
+LD-98136F62,Arthur Moraes,,fpastor@hotmail.com,+55 68 5175-1466,Cold Call,,2024-12-22T19:52:08.350487
+LD-DD2312F7,Benicio Macedo,,vmendes@uol.com.br,+55 87 8959-3671,Paid Social,AD-BA91E7C0,2023-12-13T16:29:13.014824
+LD-ACFB3BCE,Isis Oliveira,,guilherme83@hotmail.com,+55 98 6515-2925,Cold Call,,2026-02-12T14:49:43.106070
+LD-E0EE7B4B,Bárbara Alves,,yasmin27@bol.com.br,+55 61 4539-0779,Webinar,,2024-05-23T15:55:10.372966
+LD-2A2491EE,Ana Clara Lima,Borges - EI,umendes@bol.com.br,+55 47 6774-7493,Paid Search,AD-5FAB57F9,2026-02-14T01:31:22.380340
+LD-879309D9,João Guilherme Guerra,Brito,sampaioasafe@bol.com.br,+55 24 4249-9238,Paid Social,AD-5FAB57F9,2025-09-27T13:03:38.234082
+LD-B34F434E,João Vitor Correia,,fariaseloah@icloud.com,+55 51 4137-1576,Webinar,,2024-08-13T23:18:34.994115
+LD-CED7F3B4,Cauê Vieira,,nvieira@uol.com.br,19 6637-6826,Organic Search,,2025-06-23T23:41:09.361237
+LD-2F6A2715,Alexandre da Rosa,,nogueiraarthur@uol.com.br,74 2746-2467,Webinar,,2025-08-31T12:17:58.328465
+LD-8A011B3A,Eduarda Brito,Aragão Melo - ME,karagao@gmail.com,51 9002-0153,Organic Search,,2026-09-13T11:39:51.996852
+LD-6C745723,Bernardo Vargas,,ester97@live.com,+55 77 7487-6700,Referral,,2026-01-06T14:07:39.749904
+LD-1CC18903,Anthony Montenegro,,vmacedo@gmail.com,+55 75 8628-2613,Paid Search,AD-20755B83,2026-04-16T09:07:31.337850
+LD-0713D356,Srta. Agatha Lima,Fogaça Gomes S.A.,anthonysampaio@bol.com.br,+55 86 9215-1059,Paid Social,AD-A37482A2,2024-10-19T01:19:29.775944
+LD-D2B0F2E8,Mariah Monteiro,,msousa@terra.com.br,55 5457-4504,Referral,,2026-02-20T02:37:47.691117
+LD-9AA407D5,Hadassa Barbosa,,asilveira@terra.com.br,51 7696-8625,Cold Call,,2024-11-15T21:10:47.517544
+LD-C7EEA72C,Enrico Pacheco,,moraesheitor@uol.com.br,+55 49 1576-1065,Cold Call,,2026-05-24T17:17:37.972625
+LD-DBC12015,Srta. Bianca Pinto,,matteoguerra@outlook.com.br,+55 27 7797-8987,Organic Search,,2024-08-15T08:27:11.692040
+LD-E4C0A995,Levi Aparecida,Pinto,matteoda-conceicao@uol.com.br,45 6028-7735,Organic Search,,2026-06-30T13:40:14.099697
+LD-D003F8E5,Pedro Miguel Rezende,,gaelribeiro@uol.com.br,46 0323-9054,Organic Search,,2025-11-23T15:53:32.302239
+LD-B3525766,Diego Moreira,Machado,jesuskaique@bol.com.br,+55 14 7735-2118,Webinar,,2025-04-01T21:40:34.840056
+LD-089D9B2D,Ravi Lucca Oliveira,,bsampaio@terra.com.br,+55 68 5102-9530,Organic Search,,2024-03-22T05:08:54.109571
+LD-BC6C0F22,Fernando Rocha,,guerramaria-cecilia@bol.com.br,51 5540-1999,Organic Search,,2024-10-27T12:41:49.997321
+LD-698FF1BB,Zoe Montenegro,,antonynascimento@hotmail.com,+55 91 3362-4369,Organic Search,,2025-12-11T13:46:23.398304
+LD-E0E332AF,Bernardo Teixeira,,duarteana-luiza@outlook.com.br,+55 15 2216-4136,Referral,,2026-01-02T13:05:14.953415
+LD-89D11A53,Sr. Pedro Lucas Marques,,carolina00@bol.com.br,+55 79 1145-8837,Organic Search,,2025-05-10T20:13:12.264119
+LD-F3D970AB,Vinícius Gomes,Garcia e Filhos,luaradias@hotmail.com,24 1322-5101,Paid Search,AD-FA2397C3,2025-10-07T17:52:32.887060
+LD-C6ED4ABE,Maria Liz Moura,,qmelo@uol.com.br,13 6055-8102,Organic Search,,2026-03-25T02:24:29.303043
+LD-2B348814,Dr. Théo Costela,,noah61@yahoo.com.br,34 5566-9094,Paid Social,AD-8AF54923,2025-09-22T19:32:03.683205
+LD-439C2D35,Luísa Oliveira,Peixoto Nunes e Filhos,agathanascimento@live.com,+55 35 4007-1712,Paid Search,AD-13735D4B,2025-11-05T07:13:49.470711
+LD-D552BD3D,Theo Araújo,Viana,aliciasales@bol.com.br,+55 48 6113-4388,Organic Search,,2025-02-11T00:00:01.145524
+LD-D74C57DA,Olívia Gomes,,aragaoyuri@uol.com.br,+55 71 5321-1774,Paid Search,AD-558F8A71,2025-02-24T09:41:42.950764
+LD-DB1F7721,Giovanna Macedo,Fernandes,moraesemilly@hotmail.com,+55 12 6858-3242,Webinar,,2026-10-14T02:09:23.374322
+LD-ADB26687,Srta. Isadora Mendes,Albuquerque,henrymarques@yahoo.com.br,88 1929-2084,Webinar,,2023-10-25T22:46:08.112594
+LD-40A30E79,Daniela Farias,Nascimento Ltda.,andre71@uol.com.br,68 1200-0481,Webinar,,2025-12-30T17:40:06.327144
+LD-6F00DFE6,Heloísa Fonseca,Rezende,camargomaria-liz@outlook.com.br,35 0726-3710,Organic Search,,2023-11-15T15:47:01.089799
+LD-133B2B39,Clara Souza,Siqueira,pedro-henrique84@outlook.com.br,+55 85 8558-9412,Webinar,,2025-10-13T22:22:40.681696
+LD-30F98F0C,Breno Souza,,tfogaca@icloud.com,18 0274-6500,Paid Search,AD-BA91E7C0,2026-07-15T13:38:57.103837
+LD-6E284BBE,Rafaela Freitas,Farias e Filhos,da-costamelina@uol.com.br,+55 65 6109-4869,Webinar,,2026-07-05T11:28:54.362284
+LD-2CF4551B,Ana Cecília Pereira,da Cruz e Filhos,mendesana-laura@outlook.com.br,71 1086-9968,Organic Search,,2024-09-06T16:19:07.566219
+LD-2594BB0B,Gustavo Barros,Moraes,eduarda57@uol.com.br,+55 16 3044-0110,Paid Social,AD-1B2A2E4C,2025-11-21T15:10:09.802424
+LD-59800365,Carolina Correia,Oliveira Ltda.,hpires@uol.com.br,+55 88 0547-2444,Organic Search,,2024-08-24T05:35:04.751314
+LD-CB3806F1,Henrique Vasconcelos,Albuquerque Duarte S.A.,evasconcelos@outlook.com.br,87 8954-4312,Cold Call,,2024-03-13T03:57:39.769487
+LD-1263811B,Brenda Pimenta,Siqueira,jesusmaya@terra.com.br,+55 69 7941-5947,Paid Social,AD-558F8A71,2026-10-12T06:04:17.404189
+LD-78B630E5,Dra. Lara Costela,Albuquerque - ME,stelladuarte@gmail.com,+55 19 7206-6927,Paid Social,AD-E37EA4F2,2025-01-31T11:12:11.503239
+LD-715DAC64,Enrico Campos,,anthony-gabrielda-rosa@yahoo.com.br,+55 93 5913-6546,Paid Search,AD-00464353,2026-09-23T12:13:52.675343
+LD-57E10406,Isabel Ramos,Araújo Cavalcanti e Filhos,kda-cruz@bol.com.br,+55 18 2848-6510,Paid Search,AD-AC8B8A5A,2023-12-26T01:55:12.481623
+LD-BC885993,Luigi Mendonça,Brito S.A.,diegonunes@icloud.com,89 1497-0217,Paid Social,AD-E881F4F9,2025-10-15T06:31:32.252734
+LD-B6EFDE41,Cauê Novaes,,caiofonseca@live.com,51 5909-6616,Cold Call,,2025-01-14T19:49:51.339862
+LD-12FEEC40,Dr. Murilo Castro,Macedo - EI,goncalvesjoao-felipe@gmail.com,+55 45 3551-6181,Webinar,,2024-11-12T14:21:38.866218
+LD-623F4FA7,Nicole Dias,Alves,henriquesampaio@terra.com.br,+55 33 9573-0273,Organic Search,,2024-09-09T21:19:15.295755
+LD-085384D9,Rafael Costela,,maria-fernandacarvalho@live.com,+55 18 5472-2650,Paid Social,AD-92D27CAE,2026-09-19T09:04:55.138984
+LD-C378C7DF,Renan Cavalcante,,xvasconcelos@bol.com.br,66 9588-3723,Organic Search,,2026-07-20T17:42:10.221389
+LD-C8B77A72,Gustavo Vargas,,enrico36@uol.com.br,+55 55 0592-4347,Referral,,2025-04-24T02:17:14.667701
+LD-8E67B84D,Isabella Dias,,hpereira@uol.com.br,+55 22 6713-3488,Organic Search,,2025-12-04T20:29:09.141035
+LD-D8EFA2E7,Heloísa Gonçalves,,isabellyandrade@terra.com.br,81 6207-2634,Organic Search,,2025-11-02T18:17:49.645873
+LD-3475BE85,Ana Cecília Vargas,da Mata - EI,wcassiano@outlook.com.br,91 6770-7744,Paid Social,AD-59819505,2025-03-18T05:39:04.177027
+LD-00FA933E,Alice Fogaça,da Cruz,gael-henriquegarcia@gmail.com,+55 28 6565-7505,Cold Call,,2026-05-17T17:46:35.303567
+LD-2A8802AB,Amanda Cirino,,pedroda-conceicao@bol.com.br,82 9536-7334,Organic Search,,2024-10-11T13:54:54.280215
+LD-44FC0020,Joaquim Siqueira,,aparecidaluan@icloud.com,+55 46 4398-4948,Webinar,,2026-02-12T08:14:13.980816
+LD-447709FA,Murilo das Neves,Vargas Oliveira e Filhos,ottoda-luz@gmail.com,+55 11 3900-2365,Organic Search,,2025-09-27T09:46:11.251377
+LD-2465CADD,Maria Cecília Nogueira,Carvalho,dda-rocha@gmail.com,+55 48 4599-2269,Referral,,2025-01-13T23:21:44.403567
+LD-35A31D14,Isis Gomes,da Cruz Ltda.,vitormarques@outlook.com.br,+55 82 9416-4275,Paid Social,AD-45D26606,2025-10-20T08:43:51.625818
+LD-B3BF9587,Luiz Fernando Garcia,Vargas S/A,pdas-neves@terra.com.br,+55 86 9787-1162,Webinar,,2025-11-28T22:14:43.649414
+LD-14B8F0AF,Sra. Heloísa Azevedo,,zviana@uol.com.br,0300 595 3666,Paid Search,AD-CB6E7A3D,2026-07-15T11:42:40.140768
+LD-F70B7C33,Eduardo Cavalcante,,mathiasrezende@terra.com.br,+55 49 4970-3398,Referral,,2023-11-26T10:51:09.082412
+LD-9F9A1CC1,Oliver Mendes,,sophie61@hotmail.com,11 9635-7936,Cold Call,,2025-11-13T21:27:49.272050
+LD-BEBA35A3,Sra. Maria Isis da Mota,Dias,bbarros@yahoo.com.br,+55 95 4311-5369,Webinar,,2025-09-17T14:59:39.363790
+LD-C82B8977,Srta. Helena Barbosa,,olivia93@bol.com.br,+55 53 7952-8133,Paid Social,AD-68A4B358,2026-05-01T18:22:07.224390
+LD-915C59A1,Gustavo Henrique Castro,,davi-lucas93@gmail.com,95 1344-2480,Cold Call,,2026-05-03T19:28:15.490920
+LD-C139632F,Pedro Henrique Melo,Moura,carvalhopedro-henrique@hotmail.com,+55 33 9648-6903,Webinar,,2026-06-19T12:38:38.938877
+LD-8BE40B3C,Maria Eduarda Dias,Novais,stellaaraujo@bol.com.br,97 0636-7737,Cold Call,,2026-04-05T16:14:41.843528
+LD-E7944E3C,Bruna Lopes,Almeida,maria-luiza82@uol.com.br,+55 63 7602-4148,Paid Social,AD-55C21A10,2024-07-28T08:57:57.505885
+LD-4E26AFC6,Yasmin Sá,Jesus e Filhos,theo23@uol.com.br,73 6804-7107,Paid Social,AD-CD057B08,2026-09-12T10:26:45.490850
+LD-E402A570,Nicole Pacheco,,cmacedo@bol.com.br,+55 43 5520-4890,Organic Search,,2026-08-27T03:44:53.446131
+LD-01F2C421,Bella Sampaio,,dpeixoto@yahoo.com.br,+55 87 0595-7457,Webinar,,2024-03-30T21:46:15.523622
+LD-D0091DEA,Bryan da Costa,,caio55@uol.com.br,22 1395-0340,Organic Search,,2024-03-11T04:18:39.689712
+LD-6182B947,Vitor Gabriel Jesus,,juancardoso@terra.com.br,63 5059-6387,Referral,,2026-01-05T18:50:42.683422
+LD-060D1F08,Fernando Costela,,jpimenta@bol.com.br,+55 46 9182-2778,Paid Search,AD-5F1244BD,2025-10-19T04:01:42.927980
+LD-0FED819F,Juliana Barros,,aribeiro@outlook.com.br,+55 11 9663-3402,Organic Search,,2024-06-12T23:47:23.754447
+LD-09D75177,Bruno Correia,,da-pazjose-pedro@outlook.com.br,33 3825-5877,Paid Social,AD-E37EA4F2,2025-11-05T19:37:12.269904
+LD-1BC91C5A,Maria Clara Moraes,,emoraes@bol.com.br,+55 68 4276-2483,Referral,,2025-03-01T13:01:31.635516
+LD-46925F6E,Bárbara Camargo,Casa Grande da Mota Ltda.,alveserick@icloud.com,66 7711-1945,Paid Search,AD-5FAB57F9,2026-05-29T18:42:09.400679
+LD-C25F2CAC,Paulo Pastor,,rviana@uol.com.br,+55 61 4456-1755,Organic Search,,2026-08-24T23:43:48.015604
+LD-C1CDFAD1,Maria Laura Silveira,,juliaandrade@uol.com.br,98 8575-2471,Paid Search,AD-A5E06065,2026-07-09T16:08:20.614689
+LD-BD82977F,Emanuella Moraes,Moraes Alves - EI,ppacheco@icloud.com,+55 75 0885-5847,Cold Call,,2025-12-06T03:30:49.106134
+LD-07139E0F,Marcelo Albuquerque,,amanda27@terra.com.br,+55 86 0725-0430,Paid Social,AD-758ADADF,2025-06-14T18:52:30.122032
+LD-A378C7CD,Erick Viana,,nogueiradiogo@hotmail.com,+55 93 2363-2596,Referral,,2026-03-01T00:56:00.253909
+LD-6724ECB9,Luiz Fernando Brito,,josuebrito@bol.com.br,64 7800-5018,Paid Search,AD-B3459EA7,2025-06-08T08:06:23.048055
+LD-25EE159D,Mariana Guerra,,henry-gabrielvieira@gmail.com,+55 73 3548-2541,Referral,,2025-11-28T01:00:57.413961
+LD-7C17155C,Ana Lívia da Conceição,,almeidamaria-sophia@icloud.com,+55 81 9863-0269,Paid Social,AD-76E1E09C,2024-08-31T05:30:40.889163
+LD-17CE1468,Davi Nunes,,camargoana-julia@outlook.com.br,32 0003-9253,Paid Search,AD-5F1244BD,2026-01-09T01:35:39.417945
+LD-5200A49B,Isabela Costela,Alves - EI,camaraana-luiza@outlook.com.br,+55 33 7005-5388,Cold Call,,2024-11-21T17:23:30.942219
+LD-057DBD2A,Catarina Barros,,ayla75@outlook.com.br,+55 88 3255-9441,Cold Call,,2026-07-20T22:34:23.640322
+LD-62B07053,Bruna Santos,,teixeirajosue@terra.com.br,+55 61 6258-0775,Paid Search,AD-C32953C3,2024-10-17T20:14:23.059881
+LD-41F324A7,Dr. João Lucas Duarte,,isaaccostela@terra.com.br,+55 43 8541-9350,Paid Social,AD-91297035,2026-10-04T18:07:16.753423
+LD-AADFED02,Miguel da Cunha,,bianca65@live.com,83 8969-9777,Cold Call,,2025-02-06T20:10:09.064134
+LD-79A6437F,Sra. Ana Vitória Correia,da Mata,mendoncarafaela@yahoo.com.br,37 0780-9070,Cold Call,,2024-06-06T15:09:05.654471
+LD-7067CCDE,Arthur Câmara,,yuricosta@live.com,+55 14 0287-4431,Paid Social,AD-BA91E7C0,2023-11-27T02:27:51.408637
+LD-2C4E2859,Camila Câmara,Souza,nda-cunha@uol.com.br,75 2673-0441,Referral,,2026-10-16T23:28:46.049906
+LD-CAF37130,Sr. Anthony da Rocha,,jose-miguel79@gmail.com,+55 97 9039-8601,Cold Call,,2024-12-10T13:44:06.641270
+LD-88B0C5F6,Aylla Rezende,Câmara,catarina78@terra.com.br,49 1231-4310,Cold Call,,2025-03-23T01:12:41.860486
+LD-AD2D73F3,Lunna Moura,,abreumaria-flor@gmail.com,27 6369-0915,Cold Call,,2024-06-15T05:20:09.992478
+LD-E2F60AFE,Maria Vitória Farias,,xaparecida@terra.com.br,27 6716-1283,Referral,,2025-11-19T10:34:29.656560
+LD-B1894F7E,Cauê Barros,,esterbarbosa@outlook.com.br,17 5984-3784,Referral,,2025-07-13T23:21:21.769811
+LD-6637E62D,Maria Pimenta,,msilva@uol.com.br,+55 47 0256-7962,Webinar,,2026-10-13T10:58:46.053071
+LD-2EEB087C,Josué Andrade,,da-cruzbento@icloud.com,86 8137-7647,Webinar,,2024-11-06T10:30:59.933177
+LD-AD1A0134,João Moura,Mendonça S.A.,taraujo@live.com,67 9810-5776,Webinar,,2026-09-28T08:44:21.677647
+LD-C6DFF385,Apollo Ferreira,Pacheco Gonçalves S/A,oliversiqueira@outlook.com.br,54 7620-0787,Cold Call,,2026-02-06T08:39:33.152697
+LD-D61DBC91,Sra. Maitê Aragão,,wborges@yahoo.com.br,22 0478-8224,Paid Search,AD-20755B83,2024-05-23T09:03:48.874984
+LD-D5B69AB5,Pedro Lima,,jose-pedrofonseca@yahoo.com.br,45 7120-9964,Webinar,,2024-08-10T01:34:16.761757
+LD-3E5B1A07,Emanuel Azevedo,,olivianogueira@bol.com.br,+55 34 0592-9866,Paid Search,AD-6798B356,2024-08-13T18:00:21.329961
+LD-A14A8086,Vinícius Nascimento,,lopesjulia@outlook.com.br,+55 64 1270-1935,Referral,,2024-12-03T21:19:53.265496
+LD-B8E9B108,Davi Lucas Albuquerque,Cavalcanti,agatha12@bol.com.br,69 1160-8976,Webinar,,2025-04-07T21:52:48.800221
+LD-2F62CCF1,Sr. Diogo Costela,,oliveiraisaac@icloud.com,77 9041-2324,Paid Social,AD-BA91E7C0,2024-11-04T09:31:18.791577
+LD-A0DD0EBC,Dra. Jade Cassiano,,pachecojosue@yahoo.com.br,34 4582-1681,Paid Search,AD-55C21A10,2024-04-09T14:26:44.989048
+LD-8F1603F3,Liam Cavalcanti,,thales99@yahoo.com.br,+55 48 4595-3787,Cold Call,,2025-10-28T16:44:13.440467
+LD-C344D18F,Melissa Souza,,ccosta@terra.com.br,+55 12 2068-5399,Referral,,2026-08-15T21:47:51.345684
+LD-C3F1F176,Ana Beatriz Nogueira,,camaraana-julia@gmail.com,31 8750-5108,Cold Call,,2026-08-18T14:55:18.433839
+LD-2ECA1F67,Enzo Fogaça,Cavalcante - ME,da-cruzbernardo@uol.com.br,+55 63 8479-2968,Paid Social,AD-984E108C,2026-09-29T22:09:04.413728
+LD-028C0D5C,Vitor Gabriel Dias,Melo S.A.,fernandeslucas-gabriel@terra.com.br,+55 27 2867-9796,Paid Social,AD-B4337A63,2026-07-03T01:31:20.893835
+LD-ABCB80D4,Marcela Vieira,,srios@bol.com.br,21 8134-1093,Paid Social,AD-13735D4B,2024-09-07T19:33:26.617092
+LD-6F3C65D5,Dr. Bento da Paz,,pedro-henrique14@outlook.com.br,+55 17 7135-4682,Webinar,,2025-07-03T08:03:26.010091
+LD-BA234FD8,Matteo Cassiano,Santos Ltda.,pietroduarte@uol.com.br,34 9380-5425,Paid Social,AD-76E1E09C,2026-09-07T14:17:54.117541
+LD-BAB80075,Juan Araújo,,aribeiro@hotmail.com,13 5503-3134,Paid Search,AD-B3459EA7,2025-12-18T08:51:20.967693
+LD-A7C7A82E,Paulo Ferreira,,machadoagatha@live.com,85 6803-2117,Paid Search,AD-984E108C,2024-03-31T07:39:48.987674
+LD-03BFB931,Davi Lucas Sousa,Rocha S/A,sofia90@gmail.com,+55 95 8967-7080,Paid Search,AD-68A4B358,2025-11-25T18:08:52.150457
+LD-EAA599B9,Enzo da Rocha,,anthony13@uol.com.br,67 3939-8013,Webinar,,2026-06-13T16:08:25.652498
+LD-51782DEE,Arthur Gonçalves,Jesus Vieira S/A,zfreitas@terra.com.br,97 9508-5377,Webinar,,2026-08-05T14:23:02.949937
+LD-A81386B3,Maria Liz Campos,,isadorasiqueira@icloud.com,43 5227-3240,Paid Search,AD-C32953C3,2024-02-20T19:35:39.341258
+LD-0D4F78B0,Lorena Borges,,yuririos@live.com,69 6350-8605,Referral,,2026-02-07T19:39:40.077035
+LD-912DA833,Fernanda Almeida,Aparecida,lais70@gmail.com,0800 505 3160,Webinar,,2023-12-09T00:54:01.046043
+LD-86A719CF,Eduardo Duarte,Cardoso,fazevedo@terra.com.br,19 2477-3511,Paid Search,AD-FA2397C3,2024-12-27T17:43:38.290025
+LD-1B2B7CC6,Dr. Yan da Mata,,lucas33@outlook.com.br,99 7901-0429,Referral,,2026-08-26T21:45:35.882025

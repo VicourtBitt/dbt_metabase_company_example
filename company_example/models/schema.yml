@@ -1,0 +1,50 @@
+
+version: 2
+
+models:
+  # STAGING LAYER
+  - name: stg_clients
+    description: "This model is responsible for transforming the raw data from the clients table into a structured format suitable for analysis. It standardizes the data types, formats, and applies necessary transformations to ensure consistency and accuracy."
+    columns:
+      - name: name
+        description: "The full name of the client, formatted in title case."
+        tests:
+          - not_null
+      - name: type
+        description: "The type of client (e.g., individual, corporate)."
+        tests:
+          - not_null
+      - name: document
+        description: "The client's document number, stripped of any non-numeric characters."
+        tests:
+          - not_null
+          - unique
+      - name: phone_number
+        description: "The client's contact phone number."
+        tests:
+          - not_null
+      - name: email
+        description: "The client's email address."
+        tests:
+          - not_null
+          - unique
+      - name: address
+        description: "The client's physical address, formatted in title case."
+      - name: zip_code
+        description: "The postal code associated with the client's address."
+      - name: type_of_client
+        description: "A categorization of the client based on their relationship with the company."
+      - name: client_group
+        description: "A grouping of clients based on shared characteristics or behaviors."
+      - name: birthday
+        description: "The client's date of birth, stored as a date type."
+        tests:
+          - not_null
+      - name: external_id
+        description: "A unique identifier for the client, derived from the incremental number."
+        tests:
+          - not_null
+          - unique
+
+  - name: stg_orders
+    description: "This model transforms the raw data from the orders table into a structured format suitable for analysis. It standardizes the data types, formats, and applies necessary transformations to ensure consistency and accuracy."  
