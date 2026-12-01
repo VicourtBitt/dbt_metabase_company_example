@@ -16,5 +16,5 @@ seeds:
           - unique
           - relationships:
               arguments:
-                to: ref('raw_products')
+                to: ref('stg_products')
                 field: product_id

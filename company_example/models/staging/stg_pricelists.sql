@@ -4,4 +4,4 @@ select
     cast(client_type as varchar)               as client_type,
     cast(final_price as decimal(18, 2))        as final_price,
     cast(currency as varchar)                  as currency
-from {{ ref('raw_pricelists') }}
+from {{ source('company', 'pricelists') }}

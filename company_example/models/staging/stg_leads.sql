@@ -2,7 +2,7 @@ with source as (
     select
         *,
         {{ digits_only('cast(phone as varchar)') }} as phone_digits
-    from {{ ref('raw_leads') }}
+    from {{ source('company', 'leads') }}
 )
 
 select

@@ -6,4 +6,4 @@ select
     cast(status as varchar)                    as status,
     cast(payment_method as varchar)            as payment_method,
     {{ empty_to_null('attributed_ad_id') }}    as attributed_ad_id
-from {{ ref('raw_orders') }}
+from {{ source('company', 'orders') }}

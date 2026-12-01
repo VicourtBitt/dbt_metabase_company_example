@@ -11,4 +11,4 @@ select
     cast(creative_format as varchar)           as creative_format,
     cast(ad_headline as varchar)               as ad_headline,
     cast(legacy_product_codes as varchar)      as legacy_product_codes
-from {{ ref('raw_legacy_marketing_extract') }}
+from {{ source('company', 'legacy_marketing_extract') }}
