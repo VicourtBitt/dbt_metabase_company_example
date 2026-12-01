@@ -104,6 +104,7 @@ services:
       MB_DB_USER: ${MB_DB_USER}
       MB_DB_PASS: ${MB_DB_PASS}
       MB_DB_HOST: postgres
+      MB_LOAD_SAMPLE_CONTENT: "false"
     depends_on:
       postgres:
         condition: service_healthy
@@ -115,6 +116,30 @@ services:
       timeout: 5s
       retries: 5
 
+  # One-shot job: creates the Metabase admin, connects the warehouse and builds
+  # the starter dashboard. The dashboard shows data once the marts are published.
+  metabase-init:
+    image: python:3.13-slim
+    container_name: metabase-init
+    command: ["python", "/setup/setup_metabase.py"]
+    environment:
+      METABASE_URL: http://metabase:3000
+      MB_ADMIN_EMAIL: ${MB_ADMIN_EMAIL}
+      MB_ADMIN_PASSWORD: ${MB_ADMIN_PASSWORD}
+      WAREHOUSE_HOST: postgres
+      WAREHOUSE_PORT: 5432
+      WAREHOUSE_DB: ${WAREHOUSE_DB}
+      WAREHOUSE_USER: ${WAREHOUSE_USER}
+      WAREHOUSE_PASSWORD: ${WAREHOUSE_PASSWORD}
+      WAREHOUSE_SCHEMA: ${WAREHOUSE_SCHEMA}
+    volumes:
+      - ./infra/metabase:/setup:ro
+    depends_on:
+      metabase:
+        condition: service_healthy
+    networks:
+      - pipeline
+
   postgres:
     image: postgres:${POSTGRES_VERSION:-16}
     container_name: postgres
@@ -123,8 +148,14 @@ services:
       POSTGRES_USER: ${MB_DB_USER}
       POSTGRES_DB: ${MB_DB_NAME}
       POSTGRES_PASSWORD: ${MB_DB_PASS}
+      WAREHOUSE_DB: ${WAREHOUSE_DB}
+      WAREHOUSE_USER: ${WAREHOUSE_USER}
+      WAREHOUSE_PASSWORD: ${WAREHOUSE_PASSWORD}
     volumes:
       - pg_data:/var/lib/postgresql/data
+      - ./infra/postgres:/docker-entrypoint-initdb.d:ro
+    ports:
+      - 5432:5432
     networks:
       - pipeline
     healthcheck:

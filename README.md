@@ -10,9 +10,9 @@ clients, orders, products, price lists, CRM deals, leads and marketing ads.
 | Extraction | dlt | Done: CSV extracts → DuckDB (local) or Parquet in RustFS |
 | Storage | RustFS (S3-compatible, replaces MinIO) | Running: buckets `raw` and `curated` |
 | Warehouse / query engine | Dremio | Running: reads raw Parquet from RustFS; dbt views in space `analytics` |
-| Transformation | dbt | Staging and intermediate layers done; marts pending |
-| Insertion (serving layer) | dlt → Postgres | Planned |
-| Visualization | Metabase | Container running; no dashboards yet |
+| Transformation | dbt | Done: staging → intermediate → marts (Iceberg tables in `curated`) |
+| Insertion (serving layer) | dlt → Postgres | Done: marts copied to the `warehouse` database over Arrow Flight |
+| Visualization | Metabase | Done: setup job connects the warehouse and builds a starter dashboard |
 | Orchestration | Airflow standalone | Planned |
 
 ## Repository layout
@@ -20,10 +20,13 @@ clients, orders, products, price lists, CRM deals, leads and marketing ads.
 ```
 data/source_system/  CSV extracts playing the role of the company's source system
 extraction/          dlt pipeline that loads the extracts into the raw layer
-docker-compose.yml   All services (storage, Dremio, Metabase)
+publishing/          dlt pipeline that copies the dbt marts into the serving Postgres
+docker-compose.yml   All services (storage, Dremio, Postgres, Metabase)
 .env.example         Settings for docker compose (copy to .env)
 infra/storage/       Bucket creation script (run by the storage-init service)
 infra/dremio/        Dremio bootstrap script (run by the dremio-init service)
+infra/postgres/      Creates the warehouse database on Postgres's first start
+infra/metabase/      Metabase setup script (run by the metabase-init service)
 requirements.txt     Python dependencies (dlt, dbt)
 company_example/     dbt project
 ```
@@ -55,23 +58,37 @@ On first start, two one-shot jobs prepare the stack and then exit:
 
 - `storage-init` creates the `raw` and `curated` buckets.
 - `dremio-init` creates the Dremio admin user, the `lake` S3 source pointing at
-  RustFS and the `analytics` space. It can be re-run safely.
+  RustFS and the `analytics` space.
+- `metabase-init` creates the Metabase admin, connects the `warehouse` database
+  (schema `marts` only) and builds the "Company overview" dashboard in the
+  "Company example" collection. The dashboard fills in once the marts are published.
+
+All three can be re-run safely, e.g. `docker compose run --rm metabase-init`.
+
+The `warehouse` database is created by `infra/postgres/create_warehouse.sh`, which
+Postgres only runs when its volume is new. If you started the stack before this
+script existed, recreate the volume with `docker compose down -v`.
 
 | Service | URL | Login |
 |---|---|---|
 | RustFS console | http://localhost:9001 | `STORAGE_ACCESS_KEY` / `STORAGE_SECRET_KEY` |
 | Dremio | http://localhost:9047 | `DREMIO_USER` / `DREMIO_PASSWORD` |
-| Metabase | http://localhost:3000 | created on first visit |
+| Metabase | http://localhost:3000 | `MB_ADMIN_EMAIL` / `MB_ADMIN_PASSWORD` |
+| Warehouse (Postgres) | localhost:5432 | `WAREHOUSE_USER` / `WAREHOUSE_PASSWORD` |
 
 ### Running the pipeline against the stack
 
 ```bash
 set -a && . ./.env && set +a
-python extraction/pipeline.py --destination s3     # Parquet into s3://raw/company/
-cd company_example && dbt build --target dremio
+python extraction/pipeline.py --destination s3       # Parquet into s3://raw/company/
+(cd company_example && dbt build --target dremio)     # views in `analytics`, marts in lake.curated
+python publishing/publish_marts.py --source dremio    # marts into the warehouse database
 ```
 
-The dbt models then show up in Dremio under the `analytics` space.
+Then open the "Company overview" dashboard in Metabase.
+
+To publish the local DuckDB marts instead (with the Postgres service running), use
+`python publishing/publish_marts.py --source duckdb`.
 
 ### Why RustFS instead of MinIO
 
