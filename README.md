@@ -13,7 +13,7 @@ clients, orders, products, price lists, CRM deals, leads and marketing ads.
 | Transformation | dbt | Done: staging → intermediate → marts (Iceberg tables in `curated`) |
 | Insertion (serving layer) | dlt → Postgres | Done: marts copied to the `warehouse` database over Arrow Flight |
 | Visualization | Metabase | Done: setup job connects the warehouse and builds a starter dashboard |
-| Orchestration | Airflow standalone | Planned |
+| Orchestration | Airflow standalone + Cosmos | Done: `company_pipeline` DAG runs extract → dbt → publish |
 
 ## Repository layout
 
@@ -21,7 +21,8 @@ clients, orders, products, price lists, CRM deals, leads and marketing ads.
 data/source_system/  CSV extracts playing the role of the company's source system
 extraction/          dlt pipeline that loads the extracts into the raw layer
 publishing/          dlt pipeline that copies the dbt marts into the serving Postgres
-docker-compose.yml   All services (storage, Dremio, Postgres, Metabase)
+orchestration/       Airflow image (Dockerfile) and the company_pipeline DAG
+docker-compose.yml   All services (storage, Dremio, Postgres, Metabase, Airflow)
 .env.example         Settings for docker compose (copy to .env)
 infra/storage/       Bucket creation script (run by the storage-init service)
 infra/dremio/        Dremio bootstrap script (run by the dremio-init service)
@@ -75,8 +76,34 @@ script existed, recreate the volume with `docker compose down -v`.
 | Dremio | http://localhost:9047 | `DREMIO_USER` / `DREMIO_PASSWORD` |
 | Metabase | http://localhost:3000 | `MB_ADMIN_EMAIL` / `MB_ADMIN_PASSWORD` |
 | Warehouse (Postgres) | localhost:5432 | `WAREHOUSE_USER` / `WAREHOUSE_PASSWORD` |
+| Airflow | http://localhost:8080 | no login (demo setting, see below) |
 
-### Running the pipeline against the stack
+### Running the pipeline with Airflow
+
+The `company_pipeline` DAG runs the whole flow daily (it starts paused):
+
+1. `extract_raw`: dlt loads the CSVs into `s3://raw/company/` as Parquet.
+2. `transform`: Cosmos turns each dbt model into a run task and a test task on Dremio.
+3. `publish_marts`: dlt copies the marts into the `warehouse` database.
+
+Unpause it and trigger a run from the Airflow UI, or:
+
+```bash
+docker exec airflow airflow dags unpause company_pipeline
+docker exec airflow airflow dags trigger company_pipeline
+```
+
+The first `docker compose up` builds the Airflow image (Airflow 3.4 + Cosmos, with
+dlt and dbt in a separate virtualenv so their dependencies never clash with
+Airflow's). The repository is mounted read-only into the container, so DAG and
+model changes apply without a rebuild; changes to `requirements.txt` need
+`docker compose build airflow`.
+
+**Demo-only settings:** Airflow runs in standalone mode with a SQLite metadata
+database (lost when the container is recreated) and with every visitor treated
+as an admin. Don't expose it beyond localhost.
+
+### Running the pipeline by hand
 
 ```bash
 set -a && . ./.env && set +a
