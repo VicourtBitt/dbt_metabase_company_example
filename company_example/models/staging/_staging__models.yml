@@ -1,0 +1,156 @@
+version: 2
+
+models:
+  - name: stg_clients
+    description: "This model is responsible for transforming the raw data from the clients table into a structured format suitable for analysis. It standardizes the data types, formats, and applies necessary transformations to ensure consistency and accuracy."
+    columns:
+      - name: external_id
+        description: "A unique identifier for the client, derived from the incremental number."
+        data_tests: [not_null, unique]
+      - name: name
+        description: "The full name of the client, formatted in title case."
+        data_tests: [not_null]
+      - name: type
+        description: "The type of client: F (individual), J (company) or E (foreign)."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['F', 'J', 'E']
+      - name: document
+        description: "The client's document number (CPF/CNPJ), stripped of any non-numeric characters."
+        data_tests: [not_null, unique]
+      - name: phone_number
+        description: "The client's contact phone number."
+        data_tests: [not_null]
+      - name: email
+        description: "The client's email address, in lower case."
+        data_tests: [not_null, unique]
+      - name: address
+        description: "The client's physical address, formatted in title case."
+      - name: zip_code
+        description: "The postal code associated with the client's address."
+      - name: type_of_client
+        description: "A categorization of the client based on their relationship with the company."
+      - name: client_group
+        description: "A grouping of clients based on shared characteristics or behaviors."
+      - name: birthday
+        description: "The client's date of birth, stored as a date type."
+        data_tests: [not_null]
+
+  - name: stg_orders
+    description: "One row per order, with typed columns and blank ad IDs turned into NULL."
+    columns:
+      - name: order_id
+        data_tests: [not_null, unique]
+      - name: client_external_id
+        description: "The client's incremental number; joins to stg_clients.external_id."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_clients')
+                field: external_id
+      - name: client_type
+        description: "Client type as recorded on the order. Often disagrees with stg_clients.type; see int_orders__clients."
+      - name: status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Completed', 'Cancelled', 'Pending']
+      - name: attributed_ad_id
+        description: "Ad credited with the order. Most IDs are missing from the marketing extract."
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('stg_marketing_ads')
+                field: ad_id
+              config:
+                severity: warn
+
+  - name: stg_order_lines
+    description: "One row per order line. Products are still identified by the legacy prod_XXX code."
+    columns:
+      - name: order_line_id
+        data_tests: [not_null, unique]
+      - name: order_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_orders')
+                field: order_id
+      - name: legacy_product_code
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_product_code_map')
+                field: legacy_product_code
+
+  - name: stg_products
+    description: "Product catalog."
+    columns:
+      - name: product_id
+        data_tests: [not_null, unique]
+
+  - name: stg_product_code_map
+    description: "Legacy prod_XXX code to product ID mapping (see the product_code_map seed for the assumption behind it)."
+    columns:
+      - name: legacy_product_code
+        data_tests: [not_null, unique]
+
+  - name: stg_pricelists
+    description: "Price per product and client type. Prices are in BRL or USD, see currency."
+    columns:
+      - name: pricelist_id
+        data_tests: [not_null, unique]
+      - name: product_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('stg_products')
+                field: product_id
+      - name: currency
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['BRL', 'USD']
+
+  - name: stg_crm_deals
+    description: "CRM opportunities. Client columns are filled only for Closed Won deals."
+    columns:
+      - name: deal_id
+        data_tests: [not_null, unique]
+      - name: lead_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('stg_leads')
+                field: lead_id
+      - name: client_external_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('stg_clients')
+                field: external_id
+
+  - name: stg_leads
+    description: "Marketing and sales leads, with phone numbers normalized to digits including the 55 country code."
+    columns:
+      - name: lead_id
+        data_tests: [not_null, unique]
+      - name: attributed_ad_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('stg_marketing_ads')
+                field: ad_id
+              config:
+                severity: warn
+
+  - name: stg_marketing_ads
+    description: "One row per ad from the legacy marketing extract, which repeats campaign and ad set data on each row."
+    columns:
+      - name: ad_id
+        data_tests: [not_null, unique]

@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: int_orders__clients
+    description: "Orders joined to clients on the incremental number, flagging orders whose client_type disagrees with the client record."
+    columns:
+      - name: order_id
+        data_tests: [not_null, unique]
+      - name: has_client_type_mismatch
+        description: "True when the order's client_type differs from the client's own type."
+
+  - name: int_order_lines__products
+    description: "Order lines translated from legacy product codes to current products."
+    columns:
+      - name: order_line_id
+        data_tests: [not_null, unique]
+      - name: product_id
+        data_tests: [not_null]

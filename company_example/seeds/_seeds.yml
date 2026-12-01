@@ -1,0 +1,20 @@
+version: 2
+
+seeds:
+  - name: product_code_map
+    description: >
+      Maps the legacy prod_XXX codes used by order lines and the marketing extract to
+      the current product IDs. ASSUMPTION: the mapping is positional (prod_001 is the
+      first row of raw_products, and so on). The source data has nothing that confirms
+      it, so check it against the real system before trusting product-level numbers.
+    columns:
+      - name: legacy_product_code
+        data_tests: [not_null, unique]
+      - name: product_id
+        data_tests:
+          - not_null
+          - unique
+          - relationships:
+              arguments:
+                to: ref('raw_products')
+                field: product_id
