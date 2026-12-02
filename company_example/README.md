@@ -2,8 +2,11 @@
 
 ## Layers
 
-- `seeds/`: raw CSV extracts (`raw_*`) plus `product_code_map`, a hand-made
-  mapping from legacy `prod_XXX` codes to product IDs.
+- Sources (`models/staging/_sources.yml`): raw extracts loaded by dlt as text.
+  The location depends on the target: `company` schema on DuckDB,
+  `lake.raw.company` on Dremio.
+- `seeds/product_code_map.csv`: hand-made mapping from legacy `prod_XXX` codes
+  to product IDs.
 - `models/staging/`: one model per source, with typed and cleaned columns.
 - `models/intermediate/`: fixes for the broken keys between sources.
 
@@ -12,8 +15,11 @@
 Configured in `profiles.yml` and picked with `DBT_TARGET` or `--target`:
 
 - `dev` (default): local DuckDB file `dev.duckdb`.
-- `dremio`: for the full pipeline. Needs the Dremio and MinIO services and
-  `dbt-dremio`, which are not set up yet.
+- `dremio`: the full stack. Needs `docker compose up` and the dlt pipeline run
+  with `--destination s3`. Reads `DREMIO_USER` and `DREMIO_PASSWORD` from the
+  environment.
+
+Run dbt from this folder: the DuckDB path in `profiles.yml` is relative to it.
 
 ## Cross-database macros
 

@@ -1,4 +1,94 @@
 services:
+  # ---------------------------------------------------------------- storage
+  rustfs:
+    image: rustfs/rustfs:${RUSTFS_VERSION:-1.0.7}
+    container_name: rustfs
+    hostname: rustfs
+    environment:
+      RUSTFS_ACCESS_KEY: ${STORAGE_ACCESS_KEY}
+      RUSTFS_SECRET_KEY: ${STORAGE_SECRET_KEY}
+      RUSTFS_ADDRESS: ":9000"
+      RUSTFS_CONSOLE_ENABLE: "true"
+      RUSTFS_CONSOLE_ADDRESS: ":9001"
+    volumes:
+      - rustfs_data:/data
+    ports:
+      - 9000:9000   # S3 API
+      - 9001:9001   # web console
+    networks:
+      - pipeline
+    healthcheck:
+      test: curl --fail --silent http://localhost:9000/health || exit 1
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  # One-shot job: creates the buckets the pipeline writes to.
+  storage-init:
+    image: amazon/aws-cli:${AWS_CLI_VERSION:-2.43.1}
+    container_name: storage-init
+    environment:
+      AWS_ACCESS_KEY_ID: ${STORAGE_ACCESS_KEY}
+      AWS_SECRET_ACCESS_KEY: ${STORAGE_SECRET_KEY}
+      AWS_DEFAULT_REGION: us-east-1
+      BUCKETS: ${STORAGE_RAW_BUCKET} ${STORAGE_CURATED_BUCKET}
+    entrypoint: ["/bin/sh", "/scripts/create_buckets.sh"]
+    volumes:
+      - ./infra/storage:/scripts:ro
+    depends_on:
+      rustfs:
+        condition: service_healthy
+    networks:
+      - pipeline
+
+  # ---------------------------------------------------------------- query engine
+  dremio:
+    image: dremio/dremio-oss:${DREMIO_VERSION:-26.0.5}
+    container_name: dremio
+    hostname: dremio
+    environment:
+      DREMIO_MAX_MEMORY_SIZE_MB: ${DREMIO_MAX_MEMORY_SIZE_MB:-4096}
+    volumes:
+      - dremio_data:/opt/dremio/data
+    ports:
+      - 9047:9047     # web UI and REST API
+      - 31010:31010   # JDBC/ODBC
+      - 32010:32010   # Arrow Flight
+    networks:
+      - pipeline
+    healthcheck:
+      test: curl --fail --silent http://localhost:9047/apiv2/server_status || exit 1
+      interval: 15s
+      timeout: 5s
+      retries: 20
+      start_period: 30s
+
+  # One-shot job: creates the Dremio admin user, the S3 source and the dbt space.
+  dremio-init:
+    image: python:3.13-slim
+    container_name: dremio-init
+    command: ["python", "/bootstrap/bootstrap_dremio.py"]
+    environment:
+      DREMIO_URL: http://dremio:9047
+      DREMIO_USER: ${DREMIO_USER}
+      DREMIO_PASSWORD: ${DREMIO_PASSWORD}
+      DREMIO_SOURCE_NAME: ${DREMIO_SOURCE_NAME}
+      DREMIO_SPACE: ${DREMIO_SPACE}
+      STORAGE_ENDPOINT: rustfs:9000
+      STORAGE_ACCESS_KEY: ${STORAGE_ACCESS_KEY}
+      STORAGE_SECRET_KEY: ${STORAGE_SECRET_KEY}
+      STORAGE_BUCKETS: ${STORAGE_RAW_BUCKET},${STORAGE_CURATED_BUCKET}
+    volumes:
+      - ./infra/dremio:/bootstrap:ro
+    depends_on:
+      dremio:
+        condition: service_healthy
+      storage-init:
+        condition: service_completed_successfully
+    networks:
+      - pipeline
+
+  # ---------------------------------------------------------------- visualization
   metabase:
     image: metabase/metabase:${METABASE_VERSION:-v0.65.8}
     container_name: metabase
@@ -18,7 +108,7 @@ services:
       postgres:
         condition: service_healthy
     networks:
-      - metanet1
+      - pipeline
     healthcheck:
       test: curl --fail -I http://localhost:3000/api/health || exit 1
       interval: 15s
@@ -36,7 +126,7 @@ services:
     volumes:
       - pg_data:/var/lib/postgresql/data
     networks:
-      - metanet1
+      - pipeline
     healthcheck:
       test: pg_isready -U ${MB_DB_USER} -d ${MB_DB_NAME}
       interval: 10s
@@ -44,8 +134,10 @@ services:
       retries: 5
 
 volumes:
+  rustfs_data:
+  dremio_data:
   pg_data:
 
 networks:
-  metanet1:
+  pipeline:
     driver: bridge

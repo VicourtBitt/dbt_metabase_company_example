@@ -20,22 +20,3 @@ models:
       +materialized: view
     intermediate:
       +materialized: view
-
-seeds:
-  company_example:
-    # Keep identifiers and codes as text so leading zeros and formats survive.
-    raw_clients:
-      +column_types:
-        incremental_number: varchar
-        document: varchar
-        zip_code: varchar
-        phone_number: varchar
-    raw_orders:
-      +column_types:
-        client_incremental_number: varchar
-    raw_crm_deals:
-      +column_types:
-        client_incremental_number: varchar
-    raw_leads:
-      +column_types:
-        phone: varchar

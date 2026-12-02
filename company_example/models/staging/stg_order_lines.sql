@@ -5,4 +5,4 @@ select
     cast(quantity as integer)                  as quantity,
     cast(unit_sale_price as decimal(18, 2))    as unit_sale_price,
     cast(total_amount as decimal(18, 2))       as total_amount
-from {{ ref('raw_order_lines') }}
+from {{ source('company', 'order_lines') }}

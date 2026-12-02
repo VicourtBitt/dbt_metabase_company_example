@@ -9,8 +9,8 @@ company_example:
       path: "{{ env_var('DBT_DUCKDB_PATH', 'dev.duckdb') }}"
       threads: 4
 
-    # Full pipeline target. Not usable until the Dremio and MinIO services
-    # exist and dbt-dremio is installed.
+    # Full pipeline target: Dremio reading raw Parquet from RustFS.
+    # Views go to the `analytics` space; tables and seeds to lake.curated.
     dremio:
       type: dremio
       software_host: "{{ env_var('DREMIO_HOST', 'localhost') }}"
