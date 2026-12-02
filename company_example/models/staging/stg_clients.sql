@@ -1,13 +1,13 @@
-SELECT 
-    CAST(incremental_number AS STRING) AS external_id,
-    INITCAP(CAST(name AS STRING)) AS name,
-    CAST(type AS STRING) AS type,
-    REGEX_REPLACE(CAST(document AS STRING), '[\W]', '') AS document,
-    CAST(phone_number AS STRING) AS phone_number,
-    CAST(email AS STRING) AS email,
-    INITCAP(CAST(address AS STRING)) AS address,
-    CAST(zip_code AS STRING) AS zip_code,
-    INITCAP(CAST(type_of_client AS STRING)) AS type_of_client,
-    INITCAP(CAST(client_group AS STRING)) AS client_group,
-    CAST(birthday AS DATE) AS birthday
-FROM {{ ref('raw_clients') }}
+select
+    cast(incremental_number as varchar)        as external_id,
+    {{ initcap('cast(name as varchar)') }}     as name,
+    cast(type as varchar)                      as type,
+    {{ digits_only('cast(document as varchar)') }} as document,
+    cast(phone_number as varchar)              as phone_number,
+    lower(cast(email as varchar))              as email,
+    {{ initcap('cast(address as varchar)') }}  as address,
+    cast(zip_code as varchar)                  as zip_code,
+    {{ initcap('cast(type_of_client as varchar)') }} as type_of_client,
+    {{ initcap('cast(client_group as varchar)') }}   as client_group,
+    cast(birthday as date)                     as birthday
+from {{ ref('raw_clients') }}

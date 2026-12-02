@@ -174,3 +174,9 @@ poetry.toml
 pyrightconfig.json
 
 # End of https://www.toptal.com/developers/gitignore/api/python
+
+### Project ###
+# Local databases and docker volumes
+*.duckdb
+*.duckdb.wal
+pg_data/

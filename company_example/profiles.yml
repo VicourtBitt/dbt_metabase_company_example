@@ -1,0 +1,25 @@
+# Run dbt from this folder (dbt looks for profiles.yml in the current directory).
+# Select the target with DBT_TARGET or `--target`.
+company_example:
+  target: "{{ env_var('DBT_TARGET', 'dev') }}"
+  outputs:
+    # Local development: no services needed.
+    dev:
+      type: duckdb
+      path: "{{ env_var('DBT_DUCKDB_PATH', 'dev.duckdb') }}"
+      threads: 4
+
+    # Full pipeline target. Not usable until the Dremio and MinIO services
+    # exist and dbt-dremio is installed.
+    dremio:
+      type: dremio
+      software_host: "{{ env_var('DREMIO_HOST', 'localhost') }}"
+      port: "{{ env_var('DREMIO_PORT', '9047') | int }}"
+      user: "{{ env_var('DREMIO_USER', 'dremio') }}"
+      password: "{{ env_var('DREMIO_PASSWORD', '') }}"
+      use_ssl: false
+      object_storage_source: "{{ env_var('DREMIO_OBJECT_STORAGE_SOURCE', 'lake') }}"
+      object_storage_path: "{{ env_var('DREMIO_OBJECT_STORAGE_PATH', 'curated') }}"
+      dremio_space: "{{ env_var('DREMIO_SPACE', 'analytics') }}"
+      dremio_space_folder: "{{ env_var('DREMIO_SPACE_FOLDER', 'no_schema') }}"
+      threads: 4

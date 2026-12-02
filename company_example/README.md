@@ -1,15 +1,22 @@
-Welcome to your new dbt project!
+# company_example dbt project
 
-### Using the starter project
+## Layers
 
-Try running the following commands:
-- dbt run
-- dbt test
+- `seeds/`: raw CSV extracts (`raw_*`) plus `product_code_map`, a hand-made
+  mapping from legacy `prod_XXX` codes to product IDs.
+- `models/staging/`: one model per source, with typed and cleaned columns.
+- `models/intermediate/`: fixes for the broken keys between sources.
 
+## Targets
 
-### Resources:
-- Learn more about dbt [in the docs](https://docs.getdbt.com/docs/introduction)
-- Check out [Discourse](https://discourse.getdbt.com/) for commonly asked questions and answers
-- Join the [chat](https://community.getdbt.com/) on Slack for live discussions and support
-- Find [dbt events](https://events.getdbt.com) near you
-- Check out [the blog](https://blog.getdbt.com/) for the latest news on dbt's development and best practices
+Configured in `profiles.yml` and picked with `DBT_TARGET` or `--target`:
+
+- `dev` (default): local DuckDB file `dev.duckdb`.
+- `dremio`: for the full pipeline. Needs the Dremio and MinIO services and
+  `dbt-dremio`, which are not set up yet.
+
+## Cross-database macros
+
+The models must run on both DuckDB and Dremio, so engine-specific SQL goes
+through dispatched macros in `macros/`: `initcap` (DuckDB has no `INITCAP`) and
+`digits_only` (DuckDB's `regexp_replace` needs the `g` flag).
