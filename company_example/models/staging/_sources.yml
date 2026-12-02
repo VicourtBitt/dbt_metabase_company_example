@@ -1,0 +1,19 @@
+version: 2
+
+sources:
+  - name: company
+    description: >
+      Raw source-system extracts loaded by the dlt pipeline (extraction/pipeline.py),
+      kept as text exactly as delivered. On DuckDB they live in the `company` schema;
+      on Dremio they are Parquet folders in the RustFS `raw` bucket (lake.raw.company).
+    database: "{{ 'lake' if target.type == 'dremio' else target.database }}"
+    schema: "{{ 'raw.company' if target.type == 'dremio' else 'company' }}"
+    tables:
+      - name: clients
+      - name: orders
+      - name: order_lines
+      - name: products
+      - name: pricelists
+      - name: crm_deals
+      - name: leads
+      - name: legacy_marketing_extract

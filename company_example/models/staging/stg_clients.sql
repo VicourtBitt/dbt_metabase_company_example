@@ -10,4 +10,4 @@ select
     {{ initcap('cast(type_of_client as varchar)') }} as type_of_client,
     {{ initcap('cast(client_group as varchar)') }}   as client_group,
     cast(birthday as date)                     as birthday
-from {{ ref('raw_clients') }}
+from {{ source('company', 'clients') }}
