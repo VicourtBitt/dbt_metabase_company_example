@@ -1,0 +1,42 @@
+version: 2
+
+models:
+  - name: dim_clients
+    description: "One row per client."
+    columns:
+      - name: client_id
+        data_tests: [not_null, unique]
+      - name: client_type_label
+        data_tests: [not_null]
+
+  - name: dim_products
+    description: "One row per product."
+    columns:
+      - name: product_id
+        data_tests: [not_null, unique]
+
+  - name: fct_order_lines
+    description: "One row per order line with order, client and product attributes. Amounts assumed BRL."
+    columns:
+      - name: order_line_id
+        data_tests: [not_null, unique]
+      - name: client_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_clients')
+                field: client_id
+      - name: product_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_products')
+                field: product_id
+
+  - name: fct_crm_deals
+    description: "One row per CRM deal with the lead's acquisition source."
+    columns:
+      - name: deal_id
+        data_tests: [not_null, unique]
+      - name: lead_source
+        data_tests: [not_null]

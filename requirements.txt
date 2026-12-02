@@ -1,5 +1,5 @@
 # Extraction
-dlt[duckdb,s3,parquet]==1.32.0
+dlt[duckdb,s3,parquet,postgres]==1.32.0
 
 # Transformation (DuckDB for local development, Dremio for the full stack)
 dbt-core==1.12.7
