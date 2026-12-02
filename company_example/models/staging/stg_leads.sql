@@ -17,5 +17,5 @@ select
     end                                        as phone_number,
     cast(lead_source as varchar)               as lead_source,
     {{ empty_to_null('attributed_ad_id') }}    as attributed_ad_id,
-    cast(created_at as timestamp)              as created_at
+    {{ iso_to_timestamp('created_at') }} as created_at
 from source

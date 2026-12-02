@@ -104,6 +104,7 @@ services:
       MB_DB_USER: ${MB_DB_USER}
       MB_DB_PASS: ${MB_DB_PASS}
       MB_DB_HOST: postgres
+      MB_LOAD_SAMPLE_CONTENT: "false"
     depends_on:
       postgres:
         condition: service_healthy
@@ -115,6 +116,30 @@ services:
       timeout: 5s
       retries: 5
 
+  # One-shot job: creates the Metabase admin, connects the warehouse and builds
+  # the starter dashboard. The dashboard shows data once the marts are published.
+  metabase-init:
+    image: python:3.13-slim
+    container_name: metabase-init
+    command: ["python", "/setup/setup_metabase.py"]
+    environment:
+      METABASE_URL: http://metabase:3000
+      MB_ADMIN_EMAIL: ${MB_ADMIN_EMAIL}
+      MB_ADMIN_PASSWORD: ${MB_ADMIN_PASSWORD}
+      WAREHOUSE_HOST: postgres
+      WAREHOUSE_PORT: 5432
+      WAREHOUSE_DB: ${WAREHOUSE_DB}
+      WAREHOUSE_USER: ${WAREHOUSE_USER}
+      WAREHOUSE_PASSWORD: ${WAREHOUSE_PASSWORD}
+      WAREHOUSE_SCHEMA: ${WAREHOUSE_SCHEMA}
+    volumes:
+      - ./infra/metabase:/setup:ro
+    depends_on:
+      metabase:
+        condition: service_healthy
+    networks:
+      - pipeline
+
   postgres:
     image: postgres:${POSTGRES_VERSION:-16}
     container_name: postgres
@@ -123,8 +148,14 @@ services:
       POSTGRES_USER: ${MB_DB_USER}
       POSTGRES_DB: ${MB_DB_NAME}
       POSTGRES_PASSWORD: ${MB_DB_PASS}
+      WAREHOUSE_DB: ${WAREHOUSE_DB}
+      WAREHOUSE_USER: ${WAREHOUSE_USER}
+      WAREHOUSE_PASSWORD: ${WAREHOUSE_PASSWORD}
     volumes:
       - pg_data:/var/lib/postgresql/data
+      - ./infra/postgres:/docker-entrypoint-initdb.d:ro
+    ports:
+      - 5432:5432
     networks:
       - pipeline
     healthcheck:
@@ -132,6 +163,45 @@ services:
       interval: 10s
       timeout: 5s
       retries: 5
+
+  # ---------------------------------------------------------------- orchestration
+  # Airflow standalone (scheduler, API server and DAG processor in one process).
+  # Demo setup: SQLite metadata DB and every visitor is an admin, no login.
+  airflow:
+    build:
+      context: .
+      dockerfile: orchestration/Dockerfile
+    image: company-example-airflow:3.4.0
+    container_name: airflow
+    command: standalone
+    env_file: .env
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_ALL_ADMINS: "true"
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/project/orchestration/dags
+      # Service addresses inside the compose network
+      STORAGE_ENDPOINT_URL: http://rustfs:9000
+      DREMIO_HOST: dremio
+      DREMIO_FLIGHT_URL: grpc+tcp://dremio:32010
+      WAREHOUSE_HOST: postgres
+      WAREHOUSE_PORT: 5432
+    volumes:
+      - .:/opt/airflow/project:ro
+    ports:
+      - 8080:8080
+    depends_on:
+      dremio-init:
+        condition: service_completed_successfully
+      postgres:
+        condition: service_healthy
+    networks:
+      - pipeline
+    healthcheck:
+      test: curl --fail --silent http://localhost:8080/api/v2/monitor/health || exit 1
+      interval: 15s
+      timeout: 5s
+      retries: 20
+      start_period: 30s
 
 volumes:
   rustfs_data:

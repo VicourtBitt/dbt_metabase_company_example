@@ -9,6 +9,9 @@
   to product IDs.
 - `models/staging/`: one model per source, with typed and cleaned columns.
 - `models/intermediate/`: fixes for the broken keys between sources.
+- `models/marts/`: tables for reporting (`dim_clients`, `dim_products`,
+  `fct_order_lines`, `fct_crm_deals`). On Dremio they are Iceberg tables in
+  `lake.curated`; `publishing/publish_marts.py` copies them to Postgres.
 
 ## Targets
 
@@ -25,4 +28,5 @@ Run dbt from this folder: the DuckDB path in `profiles.yml` is relative to it.
 
 The models must run on both DuckDB and Dremio, so engine-specific SQL goes
 through dispatched macros in `macros/`: `initcap` (DuckDB has no `INITCAP`) and
-`digits_only` (DuckDB's `regexp_replace` needs the `g` flag).
+`digits_only` (DuckDB's `regexp_replace` needs the `g` flag) and
+`iso_to_timestamp` (Dremio rejects the ISO `T` separator and keeps only milliseconds).
